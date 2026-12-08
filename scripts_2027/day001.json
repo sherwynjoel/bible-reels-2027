@@ -1,0 +1,44 @@
+{
+ "day": 1,
+ "title_en": "In the Beginning",
+ "title_ta": "ஆதியிலே",
+ "key_verse": "Genesis 1:1",
+ "scenes": [
+  {
+   "img": "dore_001",
+   "artist": "Gustave Doré",
+   "en": "Today we begin reading the whole Bible together.",
+   "ta": "இன்று நாம் ஒன்றாக முழு வேதாகமத்தையும் வாசிக்கத் தொடங்குகிறோம்."
+  },
+  {
+   "img": "dore_001",
+   "key": true
+  },
+  {
+   "img": "schnorr_004",
+   "artist": "Julius Schnorr von Carolsfeld",
+   "en": "God speaks, and everything comes into being: light, sky, land and seas, sun, moon and stars, and every living creature.",
+   "ta": "தேவன் பேசினார்; எல்லாம் உண்டானது. வெளிச்சம், வானம், நிலம், கடல், சூரியன், சந்திரன், நட்சத்திரங்கள், எல்லா உயிரினங்களும் உருவாயின."
+  },
+  {
+   "img": "schnorr_004",
+   "artist": "Julius Schnorr von Carolsfeld",
+   "en": "On the sixth day He creates man and woman in His own image. In chapter 2, He forms Adam from the dust, breathes life into him, places him in the garden of Eden, and gives him Eve.",
+   "ta": "ஆறாம் நாளில், தேவன் மனிதனைத் தம்முடைய சாயலில் ஆணாகவும் பெண்ணாகவும் படைத்தார். இரண்டாம் அதிகாரத்தில், தேவன் மண்ணிலிருந்து ஆதாமை உருவாக்கி, அவனுக்குள் உயிர்மூச்சை ஊதினார். அவனை ஏதேன் தோட்டத்தில் வைத்து, அவனுக்குத் துணையாக ஏவாளைக் கொடுத்தார்."
+  },
+  {
+   "img": "dore_003",
+   "artist": "Gustave Doré",
+   "en": "But in chapter 3, the serpent deceives them. They disobey God, and sin and death enter the world. Yet even there, God promises that the seed of the woman will crush the serpent's head.",
+   "ta": "ஆனால் மூன்றாம் அதிகாரத்தில், சர்ப்பம் அவர்களை ஏமாற்றியது. அவர்கள் தேவனுடைய கட்டளையை மீறினார்கள். அதனால் பாவமும் மரணமும் உலகத்திற்குள் வந்தன. ஆனாலும், பெண்ணின் சந்ததி சர்ப்பத்தின் தலையை நசுக்கும் என்று தேவன் அங்கேயே வாக்குக் கொடுத்தார்."
+  },
+  {
+   "img": "dore_crucifixion",
+   "artist": "Gustave Doré",
+   "en": "That promise points to Jesus Christ, who came to defeat sin and give us life.",
+   "ta": "அந்த வாக்குறுதி இயேசு கிறிஸ்துவைக் காட்டுகிறது. பாவத்தை வென்று, நமக்கு நித்திய வாழ்வைக் கொடுக்கவே அவர் வந்தார்."
+  }
+ ],
+ "caption_en": "Day 1 of 365 — Genesis 1–3. God creates everything good, sin enters through disobedience, and God promises a Saviour who will crush the serpent's head (Genesis 3:15). Read along with us and finish the whole Bible in 2027.",
+ "caption_ta": "நாள் 1 — ஆதியாகமம் 1–3. தேவன் எல்லாவற்றையும் நல்லதாகப் படைத்தார். கீழ்ப்படியாமையால் பாவம் உலகத்திற்குள் வந்தது. ஆனாலும் சர்ப்பத்தின் தலையை நசுக்கும் ஒரு இரட்சகரை தேவன் வாக்களித்தார் (ஆதியாகமம் 3:15). இந்த ஆண்டு முழு வேதாகமத்தையும் எங்களோடு சேர்ந்து வாசியுங்கள்."
+}

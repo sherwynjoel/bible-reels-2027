@@ -1,0 +1,8408 @@
+[
+ {
+  "day": 1,
+  "date": "2027-01-01",
+  "weekday": "Fri",
+  "reading_en": "Genesis 1–3",
+  "reading_ta": "ஆதியாகமம் 1–3",
+  "chapters": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "words": 2125
+ },
+ {
+  "day": 2,
+  "date": "2027-01-02",
+  "weekday": "Sat",
+  "reading_en": "Genesis 4–7",
+  "reading_ta": "ஆதியாகமம் 4–7",
+  "chapters": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    0,
+    6
+   ]
+  ],
+  "words": 2308
+ },
+ {
+  "day": 3,
+  "date": "2027-01-03",
+  "weekday": "Sun",
+  "reading_en": "Genesis 8–11",
+  "reading_ta": "ஆதியாகமம் 8–11",
+  "chapters": [
+   [
+    0,
+    7
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "words": 2350
+ },
+ {
+  "day": 4,
+  "date": "2027-01-04",
+  "weekday": "Mon",
+  "reading_en": "Genesis 12–16",
+  "reading_ta": "ஆதியாகமம் 12–16",
+  "chapters": [
+   [
+    0,
+    11
+   ],
+   [
+    0,
+    12
+   ],
+   [
+    0,
+    13
+   ],
+   [
+    0,
+    14
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "words": 2494
+ },
+ {
+  "day": 5,
+  "date": "2027-01-05",
+  "weekday": "Tue",
+  "reading_en": "Genesis 17–19",
+  "reading_ta": "ஆதியாகமம் 17–19",
+  "chapters": [
+   [
+    0,
+    16
+   ],
+   [
+    0,
+    17
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "words": 2667
+ },
+ {
+  "day": 6,
+  "date": "2027-01-06",
+  "weekday": "Wed",
+  "reading_en": "Genesis 20–23",
+  "reading_ta": "ஆதியாகமம் 20–23",
+  "chapters": [
+   [
+    0,
+    19
+   ],
+   [
+    0,
+    20
+   ],
+   [
+    0,
+    21
+   ],
+   [
+    0,
+    22
+   ]
+  ],
+  "words": 2448
+ },
+ {
+  "day": 7,
+  "date": "2027-01-07",
+  "weekday": "Thu",
+  "reading_en": "Genesis 24–25",
+  "reading_ta": "ஆதியாகமம் 24–25",
+  "chapters": [
+   [
+    0,
+    23
+   ],
+   [
+    0,
+    24
+   ]
+  ],
+  "words": 2537
+ },
+ {
+  "day": 8,
+  "date": "2027-01-08",
+  "weekday": "Fri",
+  "reading_en": "Genesis 26–27",
+  "reading_ta": "ஆதியாகமம் 26–27",
+  "chapters": [
+   [
+    0,
+    25
+   ],
+   [
+    0,
+    26
+   ]
+  ],
+  "words": 2157
+ },
+ {
+  "day": 9,
+  "date": "2027-01-09",
+  "weekday": "Sat",
+  "reading_en": "Genesis 28–30",
+  "reading_ta": "ஆதியாகமம் 28–30",
+  "chapters": [
+   [
+    0,
+    27
+   ],
+   [
+    0,
+    28
+   ],
+   [
+    0,
+    29
+   ]
+  ],
+  "words": 2479
+ },
+ {
+  "day": 10,
+  "date": "2027-01-10",
+  "weekday": "Sun",
+  "reading_en": "Genesis 31–32",
+  "reading_ta": "ஆதியாகமம் 31–32",
+  "chapters": [
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    31
+   ]
+  ],
+  "words": 2214
+ },
+ {
+  "day": 11,
+  "date": "2027-01-11",
+  "weekday": "Mon",
+  "reading_en": "Genesis 33–35",
+  "reading_ta": "ஆதியாகமம் 33–35",
+  "chapters": [
+   [
+    0,
+    32
+   ],
+   [
+    0,
+    33
+   ],
+   [
+    0,
+    34
+   ]
+  ],
+  "words": 1966
+ },
+ {
+  "day": 12,
+  "date": "2027-01-12",
+  "weekday": "Tue",
+  "reading_en": "Genesis 36–37",
+  "reading_ta": "ஆதியாகமம் 36–37",
+  "chapters": [
+   [
+    0,
+    35
+   ],
+   [
+    0,
+    36
+   ]
+  ],
+  "words": 1790
+ },
+ {
+  "day": 13,
+  "date": "2027-01-13",
+  "weekday": "Wed",
+  "reading_en": "Genesis 38–40",
+  "reading_ta": "ஆதியாகமம் 38–40",
+  "chapters": [
+   [
+    0,
+    37
+   ],
+   [
+    0,
+    38
+   ],
+   [
+    0,
+    39
+   ]
+  ],
+  "words": 2075
+ },
+ {
+  "day": 14,
+  "date": "2027-01-14",
+  "weekday": "Thu",
+  "reading_en": "Genesis 41–42",
+  "reading_ta": "ஆதியாகமம் 41–42",
+  "chapters": [
+   [
+    0,
+    40
+   ],
+   [
+    0,
+    41
+   ]
+  ],
+  "words": 2389
+ },
+ {
+  "day": 15,
+  "date": "2027-01-15",
+  "weekday": "Fri",
+  "reading_en": "Genesis 43–44",
+  "reading_ta": "ஆதியாகமம் 43–44",
+  "chapters": [
+   [
+    0,
+    42
+   ],
+   [
+    0,
+    43
+   ]
+  ],
+  "words": 1815
+ },
+ {
+  "day": 16,
+  "date": "2027-01-16",
+  "weekday": "Sat",
+  "reading_en": "Genesis 45–47",
+  "reading_ta": "ஆதியாகமம் 45–47",
+  "chapters": [
+   [
+    0,
+    44
+   ],
+   [
+    0,
+    45
+   ],
+   [
+    0,
+    46
+   ]
+  ],
+  "words": 2462
+ },
+ {
+  "day": 17,
+  "date": "2027-01-17",
+  "weekday": "Sun",
+  "reading_en": "Genesis 48–50",
+  "reading_ta": "ஆதியாகமம் 48–50",
+  "chapters": [
+   [
+    0,
+    47
+   ],
+   [
+    0,
+    48
+   ],
+   [
+    0,
+    49
+   ]
+  ],
+  "words": 2097
+ },
+ {
+  "day": 18,
+  "date": "2027-01-18",
+  "weekday": "Mon",
+  "reading_en": "Exodus 1–3",
+  "reading_ta": "யாத்திராகமம் 1–3",
+  "chapters": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "words": 1910
+ },
+ {
+  "day": 19,
+  "date": "2027-01-19",
+  "weekday": "Tue",
+  "reading_en": "Exodus 4–6",
+  "reading_ta": "யாத்திராகமம் 4–6",
+  "chapters": [
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "words": 2258
+ },
+ {
+  "day": 20,
+  "date": "2027-01-20",
+  "weekday": "Wed",
+  "reading_en": "Exodus 7–9",
+  "reading_ta": "யாத்திராகமம் 7–9",
+  "chapters": [
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "words": 2626
+ },
+ {
+  "day": 21,
+  "date": "2027-01-21",
+  "weekday": "Thu",
+  "reading_en": "Exodus 10–12",
+  "reading_ta": "யாத்திராகமம் 10–12",
+  "chapters": [
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ]
+  ],
+  "words": 2731
+ },
+ {
+  "day": 22,
+  "date": "2027-01-22",
+  "weekday": "Fri",
+  "reading_en": "Exodus 13–15",
+  "reading_ta": "யாத்திராகமம் 13–15",
+  "chapters": [
+   [
+    1,
+    12
+   ],
+   [
+    1,
+    13
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "words": 2338
+ },
+ {
+  "day": 23,
+  "date": "2027-01-23",
+  "weekday": "Sat",
+  "reading_en": "Exodus 16–18",
+  "reading_ta": "யாத்திராகமம் 16–18",
+  "chapters": [
+   [
+    1,
+    15
+   ],
+   [
+    1,
+    16
+   ],
+   [
+    1,
+    17
+   ]
+  ],
+  "words": 2319
+ },
+ {
+  "day": 24,
+  "date": "2027-01-24",
+  "weekday": "Sun",
+  "reading_en": "Exodus 19–21",
+  "reading_ta": "யாத்திராகமம் 19–21",
+  "chapters": [
+   [
+    1,
+    18
+   ],
+   [
+    1,
+    19
+   ],
+   [
+    1,
+    20
+   ]
+  ],
+  "words": 2166
+ },
+ {
+  "day": 25,
+  "date": "2027-01-25",
+  "weekday": "Mon",
+  "reading_en": "Exodus 22–24",
+  "reading_ta": "யாத்திராகமம் 22–24",
+  "chapters": [
+   [
+    1,
+    21
+   ],
+   [
+    1,
+    22
+   ],
+   [
+    1,
+    23
+   ]
+  ],
+  "words": 2117
+ },
+ {
+  "day": 26,
+  "date": "2027-01-26",
+  "weekday": "Tue",
+  "reading_en": "Exodus 25–26",
+  "reading_ta": "யாத்திராகமம் 25–26",
+  "chapters": [
+   [
+    1,
+    24
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "words": 1867
+ },
+ {
+  "day": 27,
+  "date": "2027-01-27",
+  "weekday": "Wed",
+  "reading_en": "Exodus 27–28",
+  "reading_ta": "யாத்திராகமம் 27–28",
+  "chapters": [
+   [
+    1,
+    26
+   ],
+   [
+    1,
+    27
+   ]
+  ],
+  "words": 1800
+ },
+ {
+  "day": 28,
+  "date": "2027-01-28",
+  "weekday": "Thu",
+  "reading_en": "Exodus 29–30",
+  "reading_ta": "யாத்திராகமம் 29–30",
+  "chapters": [
+   [
+    1,
+    28
+   ],
+   [
+    1,
+    29
+   ]
+  ],
+  "words": 2336
+ },
+ {
+  "day": 29,
+  "date": "2027-01-29",
+  "weekday": "Fri",
+  "reading_en": "Exodus 31–33",
+  "reading_ta": "யாத்திராகமம் 31–33",
+  "chapters": [
+   [
+    1,
+    30
+   ],
+   [
+    1,
+    31
+   ],
+   [
+    1,
+    32
+   ]
+  ],
+  "words": 2270
+ },
+ {
+  "day": 30,
+  "date": "2027-01-30",
+  "weekday": "Sat",
+  "reading_en": "Exodus 34–35",
+  "reading_ta": "யாத்திராகமம் 34–35",
+  "chapters": [
+   [
+    1,
+    33
+   ],
+   [
+    1,
+    34
+   ]
+  ],
+  "words": 1843
+ },
+ {
+  "day": 31,
+  "date": "2027-01-31",
+  "weekday": "Sun",
+  "reading_en": "Exodus 36–38",
+  "reading_ta": "யாத்திராகமம் 36–38",
+  "chapters": [
+   [
+    1,
+    35
+   ],
+   [
+    1,
+    36
+   ],
+   [
+    1,
+    37
+   ]
+  ],
+  "words": 2468
+ },
+ {
+  "day": 32,
+  "date": "2027-02-01",
+  "weekday": "Mon",
+  "reading_en": "Exodus 39–40",
+  "reading_ta": "யாத்திராகமம் 39–40",
+  "chapters": [
+   [
+    1,
+    38
+   ],
+   [
+    1,
+    39
+   ]
+  ],
+  "words": 1858
+ },
+ {
+  "day": 33,
+  "date": "2027-02-02",
+  "weekday": "Tue",
+  "reading_en": "Leviticus 1–4",
+  "reading_ta": "லேவியராகமம் 1–4",
+  "chapters": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "words": 2715
+ },
+ {
+  "day": 34,
+  "date": "2027-02-03",
+  "weekday": "Wed",
+  "reading_en": "Leviticus 5–6",
+  "reading_ta": "லேவியராகமம் 5–6",
+  "chapters": [
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "words": 1633
+ },
+ {
+  "day": 35,
+  "date": "2027-02-04",
+  "weekday": "Thu",
+  "reading_en": "Leviticus 7–8",
+  "reading_ta": "லேவியராகமம் 7–8",
+  "chapters": [
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ]
+  ],
+  "words": 2061
+ },
+ {
+  "day": 36,
+  "date": "2027-02-05",
+  "weekday": "Fri",
+  "reading_en": "Leviticus 9–11",
+  "reading_ta": "லேவியராகமம் 9–11",
+  "chapters": [
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ]
+  ],
+  "words": 2384
+ },
+ {
+  "day": 37,
+  "date": "2027-02-06",
+  "weekday": "Sat",
+  "reading_en": "Leviticus 12–13",
+  "reading_ta": "லேவியராகமம் 12–13",
+  "chapters": [
+   [
+    2,
+    11
+   ],
+   [
+    2,
+    12
+   ]
+  ],
+  "words": 2124
+ },
+ {
+  "day": 38,
+  "date": "2027-02-07",
+  "weekday": "Sun",
+  "reading_en": "Leviticus 14–15",
+  "reading_ta": "லேவியராகமம் 14–15",
+  "chapters": [
+   [
+    2,
+    13
+   ],
+   [
+    2,
+    14
+   ]
+  ],
+  "words": 2643
+ },
+ {
+  "day": 39,
+  "date": "2027-02-08",
+  "weekday": "Mon",
+  "reading_en": "Leviticus 16–18",
+  "reading_ta": "லேவியராகமம் 16–18",
+  "chapters": [
+   [
+    2,
+    15
+   ],
+   [
+    2,
+    16
+   ],
+   [
+    2,
+    17
+   ]
+  ],
+  "words": 2400
+ },
+ {
+  "day": 40,
+  "date": "2027-02-09",
+  "weekday": "Tue",
+  "reading_en": "Leviticus 19–21",
+  "reading_ta": "லேவியராகமம் 19–21",
+  "chapters": [
+   [
+    2,
+    18
+   ],
+   [
+    2,
+    19
+   ],
+   [
+    2,
+    20
+   ]
+  ],
+  "words": 2336
+ },
+ {
+  "day": 41,
+  "date": "2027-02-10",
+  "weekday": "Wed",
+  "reading_en": "Leviticus 22–23",
+  "reading_ta": "லேவியராகமம் 22–23",
+  "chapters": [
+   [
+    2,
+    21
+   ],
+   [
+    2,
+    22
+   ]
+  ],
+  "words": 2137
+ },
+ {
+  "day": 42,
+  "date": "2027-02-11",
+  "weekday": "Thu",
+  "reading_en": "Leviticus 24–25",
+  "reading_ta": "லேவியராகமம் 24–25",
+  "chapters": [
+   [
+    2,
+    23
+   ],
+   [
+    2,
+    24
+   ]
+  ],
+  "words": 2094
+ },
+ {
+  "day": 43,
+  "date": "2027-02-12",
+  "weekday": "Fri",
+  "reading_en": "Leviticus 26–27",
+  "reading_ta": "லேவியராகமம் 26–27",
+  "chapters": [
+   [
+    2,
+    25
+   ],
+   [
+    2,
+    26
+   ]
+  ],
+  "words": 2216
+ },
+ {
+  "day": 44,
+  "date": "2027-02-13",
+  "weekday": "Sat",
+  "reading_en": "Numbers 1–2",
+  "reading_ta": "எண்ணாகமம் 1–2",
+  "chapters": [
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "words": 2162
+ },
+ {
+  "day": 45,
+  "date": "2027-02-14",
+  "weekday": "Sun",
+  "reading_en": "Numbers 3–4",
+  "reading_ta": "எண்ணாகமம் 3–4",
+  "chapters": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "words": 2718
+ },
+ {
+  "day": 46,
+  "date": "2027-02-15",
+  "weekday": "Mon",
+  "reading_en": "Numbers 5–6",
+  "reading_ta": "எண்ணாகமம் 5–6",
+  "chapters": [
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ]
+  ],
+  "words": 1654
+ },
+ {
+  "day": 47,
+  "date": "2027-02-16",
+  "weekday": "Tue",
+  "reading_en": "Numbers 7",
+  "reading_ta": "எண்ணாகமம் 7",
+  "chapters": [
+   [
+    3,
+    6
+   ]
+  ],
+  "words": 1966
+ },
+ {
+  "day": 48,
+  "date": "2027-02-17",
+  "weekday": "Wed",
+  "reading_en": "Numbers 8–10",
+  "reading_ta": "எண்ணாகமம் 8–10",
+  "chapters": [
+   [
+    3,
+    7
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "words": 2316
+ },
+ {
+  "day": 49,
+  "date": "2027-02-18",
+  "weekday": "Thu",
+  "reading_en": "Numbers 11–13",
+  "reading_ta": "எண்ணாகமம் 11–13",
+  "chapters": [
+   [
+    3,
+    10
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    3,
+    12
+   ]
+  ],
+  "words": 2197
+ },
+ {
+  "day": 50,
+  "date": "2027-02-19",
+  "weekday": "Fri",
+  "reading_en": "Numbers 14–15",
+  "reading_ta": "எண்ணாகமம் 14–15",
+  "chapters": [
+   [
+    3,
+    13
+   ],
+   [
+    3,
+    14
+   ]
+  ],
+  "words": 2281
+ },
+ {
+  "day": 51,
+  "date": "2027-02-20",
+  "weekday": "Sat",
+  "reading_en": "Numbers 16–18",
+  "reading_ta": "எண்ணாகமம் 16–18",
+  "chapters": [
+   [
+    3,
+    15
+   ],
+   [
+    3,
+    16
+   ],
+   [
+    3,
+    17
+   ]
+  ],
+  "words": 2811
+ },
+ {
+  "day": 52,
+  "date": "2027-02-21",
+  "weekday": "Sun",
+  "reading_en": "Numbers 19–21",
+  "reading_ta": "எண்ணாகமம் 19–21",
+  "chapters": [
+   [
+    3,
+    18
+   ],
+   [
+    3,
+    19
+   ],
+   [
+    3,
+    20
+   ]
+  ],
+  "words": 2419
+ },
+ {
+  "day": 53,
+  "date": "2027-02-22",
+  "weekday": "Mon",
+  "reading_en": "Numbers 22–23",
+  "reading_ta": "எண்ணாகமம் 22–23",
+  "chapters": [
+   [
+    3,
+    21
+   ],
+   [
+    3,
+    22
+   ]
+  ],
+  "words": 1950
+ },
+ {
+  "day": 54,
+  "date": "2027-02-23",
+  "weekday": "Tue",
+  "reading_en": "Numbers 24–26",
+  "reading_ta": "எண்ணாகமம் 24–26",
+  "chapters": [
+   [
+    3,
+    23
+   ],
+   [
+    3,
+    24
+   ],
+   [
+    3,
+    25
+   ]
+  ],
+  "words": 2558
+ },
+ {
+  "day": 55,
+  "date": "2027-02-24",
+  "weekday": "Wed",
+  "reading_en": "Numbers 27–29",
+  "reading_ta": "எண்ணாகமம் 27–29",
+  "chapters": [
+   [
+    3,
+    26
+   ],
+   [
+    3,
+    27
+   ],
+   [
+    3,
+    28
+   ]
+  ],
+  "words": 2363
+ },
+ {
+  "day": 56,
+  "date": "2027-02-25",
+  "weekday": "Thu",
+  "reading_en": "Numbers 30–31",
+  "reading_ta": "எண்ணாகமம் 30–31",
+  "chapters": [
+   [
+    3,
+    29
+   ],
+   [
+    3,
+    30
+   ]
+  ],
+  "words": 1727
+ },
+ {
+  "day": 57,
+  "date": "2027-02-26",
+  "weekday": "Fri",
+  "reading_en": "Numbers 32–33",
+  "reading_ta": "எண்ணாகமம் 32–33",
+  "chapters": [
+   [
+    3,
+    31
+   ],
+   [
+    3,
+    32
+   ]
+  ],
+  "words": 1947
+ },
+ {
+  "day": 58,
+  "date": "2027-02-27",
+  "weekday": "Sat",
+  "reading_en": "Numbers 34–36",
+  "reading_ta": "எண்ணாகமம் 34–36",
+  "chapters": [
+   [
+    3,
+    33
+   ],
+   [
+    3,
+    34
+   ],
+   [
+    3,
+    35
+   ]
+  ],
+  "words": 2041
+ },
+ {
+  "day": 59,
+  "date": "2027-02-28",
+  "weekday": "Sun",
+  "reading_en": "Deuteronomy 1–2",
+  "reading_ta": "உபாகமம் 1–2",
+  "chapters": [
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  "words": 2295
+ },
+ {
+  "day": 60,
+  "date": "2027-03-01",
+  "weekday": "Mon",
+  "reading_en": "Deuteronomy 3–4",
+  "reading_ta": "உபாகமம் 3–4",
+  "chapters": [
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "words": 2332
+ },
+ {
+  "day": 61,
+  "date": "2027-03-02",
+  "weekday": "Tue",
+  "reading_en": "Deuteronomy 5–7",
+  "reading_ta": "உபாகமம் 5–7",
+  "chapters": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "words": 2415
+ },
+ {
+  "day": 62,
+  "date": "2027-03-03",
+  "weekday": "Wed",
+  "reading_en": "Deuteronomy 8–10",
+  "reading_ta": "உபாகமம் 8–10",
+  "chapters": [
+   [
+    4,
+    7
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    9
+   ]
+  ],
+  "words": 2143
+ },
+ {
+  "day": 63,
+  "date": "2027-03-04",
+  "weekday": "Thu",
+  "reading_en": "Deuteronomy 11–12",
+  "reading_ta": "உபாகமம் 11–12",
+  "chapters": [
+   [
+    4,
+    10
+   ],
+   [
+    4,
+    11
+   ]
+  ],
+  "words": 2008
+ },
+ {
+  "day": 64,
+  "date": "2027-03-05",
+  "weekday": "Fri",
+  "reading_en": "Deuteronomy 13–15",
+  "reading_ta": "உபாகமம் 13–15",
+  "chapters": [
+   [
+    4,
+    12
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    4,
+    14
+   ]
+  ],
+  "words": 2044
+ },
+ {
+  "day": 65,
+  "date": "2027-03-06",
+  "weekday": "Sat",
+  "reading_en": "Deuteronomy 16–18",
+  "reading_ta": "உபாகமம் 16–18",
+  "chapters": [
+   [
+    4,
+    15
+   ],
+   [
+    4,
+    16
+   ],
+   [
+    4,
+    17
+   ]
+  ],
+  "words": 2037
+ },
+ {
+  "day": 66,
+  "date": "2027-03-07",
+  "weekday": "Sun",
+  "reading_en": "Deuteronomy 19–21",
+  "reading_ta": "உபாகமம் 19–21",
+  "chapters": [
+   [
+    4,
+    18
+   ],
+   [
+    4,
+    19
+   ],
+   [
+    4,
+    20
+   ]
+  ],
+  "words": 1995
+ },
+ {
+  "day": 67,
+  "date": "2027-03-08",
+  "weekday": "Mon",
+  "reading_en": "Deuteronomy 22–24",
+  "reading_ta": "உபாகமம் 22–24",
+  "chapters": [
+   [
+    4,
+    21
+   ],
+   [
+    4,
+    22
+   ],
+   [
+    4,
+    23
+   ]
+  ],
+  "words": 2270
+ },
+ {
+  "day": 68,
+  "date": "2027-03-09",
+  "weekday": "Tue",
+  "reading_en": "Deuteronomy 25–27",
+  "reading_ta": "உபாகமம் 25–27",
+  "chapters": [
+   [
+    4,
+    24
+   ],
+   [
+    4,
+    25
+   ],
+   [
+    4,
+    26
+   ]
+  ],
+  "words": 1836
+ },
+ {
+  "day": 69,
+  "date": "2027-03-10",
+  "weekday": "Wed",
+  "reading_en": "Deuteronomy 28",
+  "reading_ta": "உபாகமம் 28",
+  "chapters": [
+   [
+    4,
+    27
+   ]
+  ],
+  "words": 2081
+ },
+ {
+  "day": 70,
+  "date": "2027-03-11",
+  "weekday": "Thu",
+  "reading_en": "Deuteronomy 29–31",
+  "reading_ta": "உபாகமம் 29–31",
+  "chapters": [
+   [
+    4,
+    28
+   ],
+   [
+    4,
+    29
+   ],
+   [
+    4,
+    30
+   ]
+  ],
+  "words": 2569
+ },
+ {
+  "day": 71,
+  "date": "2027-03-12",
+  "weekday": "Fri",
+  "reading_en": "Deuteronomy 32–34",
+  "reading_ta": "உபாகமம் 32–34",
+  "chapters": [
+   [
+    4,
+    31
+   ],
+   [
+    4,
+    32
+   ],
+   [
+    4,
+    33
+   ]
+  ],
+  "words": 2446
+ },
+ {
+  "day": 72,
+  "date": "2027-03-13",
+  "weekday": "Sat",
+  "reading_en": "Joshua 1–3",
+  "reading_ta": "யோசுவா 1–3",
+  "chapters": [
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    2
+   ]
+  ],
+  "words": 1910
+ },
+ {
+  "day": 73,
+  "date": "2027-03-14",
+  "weekday": "Sun",
+  "reading_en": "Joshua 4–6",
+  "reading_ta": "யோசுவா 4–6",
+  "chapters": [
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    5
+   ]
+  ],
+  "words": 2174
+ },
+ {
+  "day": 74,
+  "date": "2027-03-15",
+  "weekday": "Mon",
+  "reading_en": "Joshua 7–8",
+  "reading_ta": "யோசுவா 7–8",
+  "chapters": [
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "words": 2155
+ },
+ {
+  "day": 75,
+  "date": "2027-03-16",
+  "weekday": "Tue",
+  "reading_en": "Joshua 9–10",
+  "reading_ta": "யோசுவா 9–10",
+  "chapters": [
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    9
+   ]
+  ],
+  "words": 2195
+ },
+ {
+  "day": 76,
+  "date": "2027-03-17",
+  "weekday": "Wed",
+  "reading_en": "Joshua 11–13",
+  "reading_ta": "யோசுவா 11–13",
+  "chapters": [
+   [
+    5,
+    10
+   ],
+   [
+    5,
+    11
+   ],
+   [
+    5,
+    12
+   ]
+  ],
+  "words": 2030
+ },
+ {
+  "day": 77,
+  "date": "2027-03-18",
+  "weekday": "Thu",
+  "reading_en": "Joshua 14–17",
+  "reading_ta": "யோசுவா 14–17",
+  "chapters": [
+   [
+    5,
+    13
+   ],
+   [
+    5,
+    14
+   ],
+   [
+    5,
+    15
+   ],
+   [
+    5,
+    16
+   ]
+  ],
+  "words": 2435
+ },
+ {
+  "day": 78,
+  "date": "2027-03-19",
+  "weekday": "Fri",
+  "reading_en": "Joshua 18–20",
+  "reading_ta": "யோசுவா 18–20",
+  "chapters": [
+   [
+    5,
+    17
+   ],
+   [
+    5,
+    18
+   ],
+   [
+    5,
+    19
+   ]
+  ],
+  "words": 2025
+ },
+ {
+  "day": 79,
+  "date": "2027-03-20",
+  "weekday": "Sat",
+  "reading_en": "Joshua 21–22",
+  "reading_ta": "யோசுவா 21–22",
+  "chapters": [
+   [
+    5,
+    20
+   ],
+   [
+    5,
+    21
+   ]
+  ],
+  "words": 2368
+ },
+ {
+  "day": 80,
+  "date": "2027-03-21",
+  "weekday": "Sun",
+  "reading_en": "Joshua 23–24",
+  "reading_ta": "யோசுவா 23–24",
+  "chapters": [
+   [
+    5,
+    22
+   ],
+   [
+    5,
+    23
+   ]
+  ],
+  "words": 1641
+ },
+ {
+  "day": 81,
+  "date": "2027-03-22",
+  "weekday": "Mon",
+  "reading_en": "Judges 1–3",
+  "reading_ta": "நியாயாதிபதிகள் 1–3",
+  "chapters": [
+   [
+    6,
+    0
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "words": 2513
+ },
+ {
+  "day": 82,
+  "date": "2027-03-23",
+  "weekday": "Tue",
+  "reading_en": "Judges 4–6",
+  "reading_ta": "நியாயாதிபதிகள் 4–6",
+  "chapters": [
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    5
+   ]
+  ],
+  "words": 2833
+ },
+ {
+  "day": 83,
+  "date": "2027-03-24",
+  "weekday": "Wed",
+  "reading_en": "Judges 7–8",
+  "reading_ta": "நியாயாதிபதிகள் 7–8",
+  "chapters": [
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "words": 1950
+ },
+ {
+  "day": 84,
+  "date": "2027-03-25",
+  "weekday": "Thu",
+  "reading_en": "Judges 9–10",
+  "reading_ta": "நியாயாதிபதிகள் 9–10",
+  "chapters": [
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    9
+   ]
+  ],
+  "words": 2148
+ },
+ {
+  "day": 85,
+  "date": "2027-03-26",
+  "weekday": "Fri",
+  "reading_en": "Judges 11–13",
+  "reading_ta": "நியாயாதிபதிகள் 11–13",
+  "chapters": [
+   [
+    6,
+    10
+   ],
+   [
+    6,
+    11
+   ],
+   [
+    6,
+    12
+   ]
+  ],
+  "words": 2417
+ },
+ {
+  "day": 86,
+  "date": "2027-03-27",
+  "weekday": "Sat",
+  "reading_en": "Judges 14–16",
+  "reading_ta": "நியாயாதிபதிகள் 14–16",
+  "chapters": [
+   [
+    6,
+    13
+   ],
+   [
+    6,
+    14
+   ],
+   [
+    6,
+    15
+   ]
+  ],
+  "words": 2472
+ },
+ {
+  "day": 87,
+  "date": "2027-03-28",
+  "weekday": "Sun",
+  "reading_en": "Judges 17–19",
+  "reading_ta": "நியாயாதிபதிகள் 17–19",
+  "chapters": [
+   [
+    6,
+    16
+   ],
+   [
+    6,
+    17
+   ],
+   [
+    6,
+    18
+   ]
+  ],
+  "words": 2529
+ },
+ {
+  "day": 88,
+  "date": "2027-03-29",
+  "weekday": "Mon",
+  "reading_en": "Judges 20–21",
+  "reading_ta": "நியாயாதிபதிகள் 20–21",
+  "chapters": [
+   [
+    6,
+    19
+   ],
+   [
+    6,
+    20
+   ]
+  ],
+  "words": 2203
+ },
+ {
+  "day": 89,
+  "date": "2027-03-30",
+  "weekday": "Tue",
+  "reading_en": "Ruth 1–4",
+  "reading_ta": "ரூத் 1–4",
+  "chapters": [
+   [
+    7,
+    0
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    7,
+    3
+   ]
+  ],
+  "words": 2583
+ },
+ {
+  "day": 90,
+  "date": "2027-03-31",
+  "weekday": "Wed",
+  "reading_en": "1 Samuel 1–3",
+  "reading_ta": "1 சாமுவேல் 1–3",
+  "chapters": [
+   [
+    8,
+    0
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    8,
+    2
+   ]
+  ],
+  "words": 2483
+ },
+ {
+  "day": 91,
+  "date": "2027-04-01",
+  "weekday": "Thu",
+  "reading_en": "1 Samuel 4–6",
+  "reading_ta": "1 சாமுவேல் 4–6",
+  "chapters": [
+   [
+    8,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    8,
+    5
+   ]
+  ],
+  "words": 1942
+ },
+ {
+  "day": 92,
+  "date": "2027-04-02",
+  "weekday": "Fri",
+  "reading_en": "1 Samuel 7–9",
+  "reading_ta": "1 சாமுவேல் 7–9",
+  "chapters": [
+   [
+    8,
+    6
+   ],
+   [
+    8,
+    7
+   ],
+   [
+    8,
+    8
+   ]
+  ],
+  "words": 2056
+ },
+ {
+  "day": 93,
+  "date": "2027-04-03",
+  "weekday": "Sat",
+  "reading_en": "1 Samuel 10–12",
+  "reading_ta": "1 சாமுவேல் 10–12",
+  "chapters": [
+   [
+    8,
+    9
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    8,
+    11
+   ]
+  ],
+  "words": 2156
+ },
+ {
+  "day": 94,
+  "date": "2027-04-04",
+  "weekday": "Sun",
+  "reading_en": "1 Samuel 13–14",
+  "reading_ta": "1 சாமுவேல் 13–14",
+  "chapters": [
+   [
+    8,
+    12
+   ],
+   [
+    8,
+    13
+   ]
+  ],
+  "words": 2314
+ },
+ {
+  "day": 95,
+  "date": "2027-04-05",
+  "weekday": "Mon",
+  "reading_en": "1 Samuel 15–16",
+  "reading_ta": "1 சாமுவேல் 15–16",
+  "chapters": [
+   [
+    8,
+    14
+   ],
+   [
+    8,
+    15
+   ]
+  ],
+  "words": 1676
+ },
+ {
+  "day": 96,
+  "date": "2027-04-06",
+  "weekday": "Tue",
+  "reading_en": "1 Samuel 17–18",
+  "reading_ta": "1 சாமுவேல் 17–18",
+  "chapters": [
+   [
+    8,
+    16
+   ],
+   [
+    8,
+    17
+   ]
+  ],
+  "words": 2573
+ },
+ {
+  "day": 97,
+  "date": "2027-04-07",
+  "weekday": "Wed",
+  "reading_en": "1 Samuel 19–20",
+  "reading_ta": "1 சாமுவேல் 19–20",
+  "chapters": [
+   [
+    8,
+    18
+   ],
+   [
+    8,
+    19
+   ]
+  ],
+  "words": 2003
+ },
+ {
+  "day": 98,
+  "date": "2027-04-08",
+  "weekday": "Thu",
+  "reading_en": "1 Samuel 21–23",
+  "reading_ta": "1 சாமுவேல் 21–23",
+  "chapters": [
+   [
+    8,
+    20
+   ],
+   [
+    8,
+    21
+   ],
+   [
+    8,
+    22
+   ]
+  ],
+  "words": 2102
+ },
+ {
+  "day": 99,
+  "date": "2027-04-09",
+  "weekday": "Fri",
+  "reading_en": "1 Samuel 24–25",
+  "reading_ta": "1 சாமுவேல் 24–25",
+  "chapters": [
+   [
+    8,
+    23
+   ],
+   [
+    8,
+    24
+   ]
+  ],
+  "words": 2122
+ },
+ {
+  "day": 100,
+  "date": "2027-04-10",
+  "weekday": "Sat",
+  "reading_en": "1 Samuel 26–28",
+  "reading_ta": "1 சாமுவேல் 26–28",
+  "chapters": [
+   [
+    8,
+    25
+   ],
+   [
+    8,
+    26
+   ],
+   [
+    8,
+    27
+   ]
+  ],
+  "words": 2081
+ },
+ {
+  "day": 101,
+  "date": "2027-04-11",
+  "weekday": "Sun",
+  "reading_en": "1 Samuel 29–31",
+  "reading_ta": "1 சாமுவேல் 29–31",
+  "chapters": [
+   [
+    8,
+    28
+   ],
+   [
+    8,
+    29
+   ],
+   [
+    8,
+    30
+   ]
+  ],
+  "words": 1730
+ },
+ {
+  "day": 102,
+  "date": "2027-04-12",
+  "weekday": "Mon",
+  "reading_en": "2 Samuel 1–2",
+  "reading_ta": "2 சாமுவேல் 1–2",
+  "chapters": [
+   [
+    9,
+    0
+   ],
+   [
+    9,
+    1
+   ]
+  ],
+  "words": 1628
+ },
+ {
+  "day": 103,
+  "date": "2027-04-13",
+  "weekday": "Tue",
+  "reading_en": "2 Samuel 3–5",
+  "reading_ta": "2 சாமுவேல் 3–5",
+  "chapters": [
+   [
+    9,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    9,
+    4
+   ]
+  ],
+  "words": 2210
+ },
+ {
+  "day": 104,
+  "date": "2027-04-14",
+  "weekday": "Wed",
+  "reading_en": "2 Samuel 6–9",
+  "reading_ta": "2 சாமுவேல் 6–9",
+  "chapters": [
+   [
+    9,
+    5
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    9,
+    8
+   ]
+  ],
+  "words": 2459
+ },
+ {
+  "day": 105,
+  "date": "2027-04-15",
+  "weekday": "Thu",
+  "reading_en": "2 Samuel 10–12",
+  "reading_ta": "2 சாமுவேல் 10–12",
+  "chapters": [
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    9,
+    11
+   ]
+  ],
+  "words": 2425
+ },
+ {
+  "day": 106,
+  "date": "2027-04-16",
+  "weekday": "Fri",
+  "reading_en": "2 Samuel 13–14",
+  "reading_ta": "2 சாமுவேல் 13–14",
+  "chapters": [
+   [
+    9,
+    12
+   ],
+   [
+    9,
+    13
+   ]
+  ],
+  "words": 2268
+ },
+ {
+  "day": 107,
+  "date": "2027-04-17",
+  "weekday": "Sat",
+  "reading_en": "2 Samuel 15–16",
+  "reading_ta": "2 சாமுவேல் 15–16",
+  "chapters": [
+   [
+    9,
+    14
+   ],
+   [
+    9,
+    15
+   ]
+  ],
+  "words": 1867
+ },
+ {
+  "day": 108,
+  "date": "2027-04-18",
+  "weekday": "Sun",
+  "reading_en": "2 Samuel 17–18",
+  "reading_ta": "2 சாமுவேல் 17–18",
+  "chapters": [
+   [
+    9,
+    16
+   ],
+   [
+    9,
+    17
+   ]
+  ],
+  "words": 2042
+ },
+ {
+  "day": 109,
+  "date": "2027-04-19",
+  "weekday": "Mon",
+  "reading_en": "2 Samuel 19–20",
+  "reading_ta": "2 சாமுவேல் 19–20",
+  "chapters": [
+   [
+    9,
+    18
+   ],
+   [
+    9,
+    19
+   ]
+  ],
+  "words": 2327
+ },
+ {
+  "day": 110,
+  "date": "2027-04-20",
+  "weekday": "Tue",
+  "reading_en": "2 Samuel 21–22",
+  "reading_ta": "2 சாமுவேல் 21–22",
+  "chapters": [
+   [
+    9,
+    20
+   ],
+   [
+    9,
+    21
+   ]
+  ],
+  "words": 1743
+ },
+ {
+  "day": 111,
+  "date": "2027-04-21",
+  "weekday": "Wed",
+  "reading_en": "2 Samuel 23–24",
+  "reading_ta": "2 சாமுவேல் 23–24",
+  "chapters": [
+   [
+    9,
+    22
+   ],
+   [
+    9,
+    23
+   ]
+  ],
+  "words": 1744
+ },
+ {
+  "day": 112,
+  "date": "2027-04-22",
+  "weekday": "Thu",
+  "reading_en": "1 Kings 1–2",
+  "reading_ta": "1 இராஜாக்கள் 1–2",
+  "chapters": [
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    1
+   ]
+  ],
+  "words": 3027
+ },
+ {
+  "day": 113,
+  "date": "2027-04-23",
+  "weekday": "Fri",
+  "reading_en": "1 Kings 3–5",
+  "reading_ta": "1 இராஜாக்கள் 3–5",
+  "chapters": [
+   [
+    10,
+    2
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    10,
+    4
+   ]
+  ],
+  "words": 2089
+ },
+ {
+  "day": 114,
+  "date": "2027-04-24",
+  "weekday": "Sat",
+  "reading_en": "1 Kings 6–7",
+  "reading_ta": "1 இராஜாக்கள் 6–7",
+  "chapters": [
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "words": 2521
+ },
+ {
+  "day": 115,
+  "date": "2027-04-25",
+  "weekday": "Sun",
+  "reading_en": "1 Kings 8",
+  "reading_ta": "1 இராஜாக்கள் 8",
+  "chapters": [
+   [
+    10,
+    7
+   ]
+  ],
+  "words": 2155
+ },
+ {
+  "day": 116,
+  "date": "2027-04-26",
+  "weekday": "Mon",
+  "reading_en": "1 Kings 9–10",
+  "reading_ta": "1 இராஜாக்கள் 9–10",
+  "chapters": [
+   [
+    10,
+    8
+   ],
+   [
+    10,
+    9
+   ]
+  ],
+  "words": 1674
+ },
+ {
+  "day": 117,
+  "date": "2027-04-27",
+  "weekday": "Tue",
+  "reading_en": "1 Kings 11–12",
+  "reading_ta": "1 இராஜாக்கள் 11–12",
+  "chapters": [
+   [
+    10,
+    10
+   ],
+   [
+    10,
+    11
+   ]
+  ],
+  "words": 2299
+ },
+ {
+  "day": 118,
+  "date": "2027-04-28",
+  "weekday": "Wed",
+  "reading_en": "1 Kings 13–14",
+  "reading_ta": "1 இராஜாக்கள் 13–14",
+  "chapters": [
+   [
+    10,
+    12
+   ],
+   [
+    10,
+    13
+   ]
+  ],
+  "words": 2160
+ },
+ {
+  "day": 119,
+  "date": "2027-04-29",
+  "weekday": "Thu",
+  "reading_en": "1 Kings 15–16",
+  "reading_ta": "1 இராஜாக்கள் 15–16",
+  "chapters": [
+   [
+    10,
+    14
+   ],
+   [
+    10,
+    15
+   ]
+  ],
+  "words": 1999
+ },
+ {
+  "day": 120,
+  "date": "2027-04-30",
+  "weekday": "Fri",
+  "reading_en": "1 Kings 17–18",
+  "reading_ta": "1 இராஜாக்கள் 17–18",
+  "chapters": [
+   [
+    10,
+    16
+   ],
+   [
+    10,
+    17
+   ]
+  ],
+  "words": 2098
+ },
+ {
+  "day": 121,
+  "date": "2027-05-01",
+  "weekday": "Sat",
+  "reading_en": "1 Kings 19–20",
+  "reading_ta": "1 இராஜாக்கள் 19–20",
+  "chapters": [
+   [
+    10,
+    18
+   ],
+   [
+    10,
+    19
+   ]
+  ],
+  "words": 2233
+ },
+ {
+  "day": 122,
+  "date": "2027-05-02",
+  "weekday": "Sun",
+  "reading_en": "1 Kings 21–22",
+  "reading_ta": "1 இராஜாக்கள் 21–22",
+  "chapters": [
+   [
+    10,
+    20
+   ],
+   [
+    10,
+    21
+   ]
+  ],
+  "words": 2440
+ },
+ {
+  "day": 123,
+  "date": "2027-05-03",
+  "weekday": "Mon",
+  "reading_en": "2 Kings 1–3",
+  "reading_ta": "2 இராஜாக்கள் 1–3",
+  "chapters": [
+   [
+    11,
+    0
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    11,
+    2
+   ]
+  ],
+  "words": 2381
+ },
+ {
+  "day": 124,
+  "date": "2027-05-04",
+  "weekday": "Tue",
+  "reading_en": "2 Kings 4–5",
+  "reading_ta": "2 இராஜாக்கள் 4–5",
+  "chapters": [
+   [
+    11,
+    3
+   ],
+   [
+    11,
+    4
+   ]
+  ],
+  "words": 2356
+ },
+ {
+  "day": 125,
+  "date": "2027-05-05",
+  "weekday": "Wed",
+  "reading_en": "2 Kings 6–7",
+  "reading_ta": "2 இராஜாக்கள் 6–7",
+  "chapters": [
+   [
+    11,
+    5
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "words": 1861
+ },
+ {
+  "day": 126,
+  "date": "2027-05-06",
+  "weekday": "Thu",
+  "reading_en": "2 Kings 8–9",
+  "reading_ta": "2 இராஜாக்கள் 8–9",
+  "chapters": [
+   [
+    11,
+    7
+   ],
+   [
+    11,
+    8
+   ]
+  ],
+  "words": 2172
+ },
+ {
+  "day": 127,
+  "date": "2027-05-07",
+  "weekday": "Fri",
+  "reading_en": "2 Kings 10–11",
+  "reading_ta": "2 இராஜாக்கள் 10–11",
+  "chapters": [
+   [
+    11,
+    9
+   ],
+   [
+    11,
+    10
+   ]
+  ],
+  "words": 1958
+ },
+ {
+  "day": 128,
+  "date": "2027-05-08",
+  "weekday": "Sat",
+  "reading_en": "2 Kings 12–14",
+  "reading_ta": "2 இராஜாக்கள் 12–14",
+  "chapters": [
+   [
+    11,
+    11
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    11,
+    13
+   ]
+  ],
+  "words": 2369
+ },
+ {
+  "day": 129,
+  "date": "2027-05-09",
+  "weekday": "Sun",
+  "reading_en": "2 Kings 15–16",
+  "reading_ta": "2 இராஜாக்கள் 15–16",
+  "chapters": [
+   [
+    11,
+    14
+   ],
+   [
+    11,
+    15
+   ]
+  ],
+  "words": 1762
+ },
+ {
+  "day": 130,
+  "date": "2027-05-10",
+  "weekday": "Mon",
+  "reading_en": "2 Kings 17–18",
+  "reading_ta": "2 இராஜாக்கள் 17–18",
+  "chapters": [
+   [
+    11,
+    16
+   ],
+   [
+    11,
+    17
+   ]
+  ],
+  "words": 2482
+ },
+ {
+  "day": 131,
+  "date": "2027-05-11",
+  "weekday": "Tue",
+  "reading_en": "2 Kings 19–21",
+  "reading_ta": "2 இராஜாக்கள் 19–21",
+  "chapters": [
+   [
+    11,
+    18
+   ],
+   [
+    11,
+    19
+   ],
+   [
+    11,
+    20
+   ]
+  ],
+  "words": 2582
+ },
+ {
+  "day": 132,
+  "date": "2027-05-12",
+  "weekday": "Wed",
+  "reading_en": "2 Kings 22–23",
+  "reading_ta": "2 இராஜாக்கள் 22–23",
+  "chapters": [
+   [
+    11,
+    21
+   ],
+   [
+    11,
+    22
+   ]
+  ],
+  "words": 2212
+ },
+ {
+  "day": 133,
+  "date": "2027-05-13",
+  "weekday": "Thu",
+  "reading_en": "2 Kings 24–25",
+  "reading_ta": "2 இராஜாக்கள் 24–25",
+  "chapters": [
+   [
+    11,
+    23
+   ],
+   [
+    11,
+    24
+   ]
+  ],
+  "words": 1575
+ },
+ {
+  "day": 134,
+  "date": "2027-05-14",
+  "weekday": "Fri",
+  "reading_en": "1 Chronicles 1–4",
+  "reading_ta": "1 நாளாகமம் 1–4",
+  "chapters": [
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    12,
+    2
+   ],
+   [
+    12,
+    3
+   ]
+  ],
+  "words": 2740
+ },
+ {
+  "day": 135,
+  "date": "2027-05-15",
+  "weekday": "Sat",
+  "reading_en": "1 Chronicles 5–6",
+  "reading_ta": "1 நாளாகமம் 5–6",
+  "chapters": [
+   [
+    12,
+    4
+   ],
+   [
+    12,
+    5
+   ]
+  ],
+  "words": 2012
+ },
+ {
+  "day": 136,
+  "date": "2027-05-16",
+  "weekday": "Sun",
+  "reading_en": "1 Chronicles 7–9",
+  "reading_ta": "1 நாளாகமம் 7–9",
+  "chapters": [
+   [
+    12,
+    6
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    12,
+    8
+   ]
+  ],
+  "words": 2297
+ },
+ {
+  "day": 137,
+  "date": "2027-05-17",
+  "weekday": "Mon",
+  "reading_en": "1 Chronicles 10–12",
+  "reading_ta": "1 நாளாகமம் 10–12",
+  "chapters": [
+   [
+    12,
+    9
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    12,
+    11
+   ]
+  ],
+  "words": 2309
+ },
+ {
+  "day": 138,
+  "date": "2027-05-18",
+  "weekday": "Tue",
+  "reading_en": "1 Chronicles 13–16",
+  "reading_ta": "1 நாளாகமம் 13–16",
+  "chapters": [
+   [
+    12,
+    12
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    12,
+    14
+   ],
+   [
+    12,
+    15
+   ]
+  ],
+  "words": 2328
+ },
+ {
+  "day": 139,
+  "date": "2027-05-19",
+  "weekday": "Wed",
+  "reading_en": "1 Chronicles 17–20",
+  "reading_ta": "1 நாளாகமம் 17–20",
+  "chapters": [
+   [
+    12,
+    16
+   ],
+   [
+    12,
+    17
+   ],
+   [
+    12,
+    18
+   ],
+   [
+    12,
+    19
+   ]
+  ],
+  "words": 2112
+ },
+ {
+  "day": 140,
+  "date": "2027-05-20",
+  "weekday": "Thu",
+  "reading_en": "1 Chronicles 21–23",
+  "reading_ta": "1 நாளாகமம் 21–23",
+  "chapters": [
+   [
+    12,
+    20
+   ],
+   [
+    12,
+    21
+   ],
+   [
+    12,
+    22
+   ]
+  ],
+  "words": 2235
+ },
+ {
+  "day": 141,
+  "date": "2027-05-21",
+  "weekday": "Fri",
+  "reading_en": "1 Chronicles 24–27",
+  "reading_ta": "1 நாளாகமம் 24–27",
+  "chapters": [
+   [
+    12,
+    23
+   ],
+   [
+    12,
+    24
+   ],
+   [
+    12,
+    25
+   ],
+   [
+    12,
+    26
+   ]
+  ],
+  "words": 2634
+ },
+ {
+  "day": 142,
+  "date": "2027-05-22",
+  "weekday": "Sat",
+  "reading_en": "1 Chronicles 28–29",
+  "reading_ta": "1 நாளாகமம் 28–29",
+  "chapters": [
+   [
+    12,
+    27
+   ],
+   [
+    12,
+    28
+   ]
+  ],
+  "words": 1872
+ },
+ {
+  "day": 143,
+  "date": "2027-05-23",
+  "weekday": "Sun",
+  "reading_en": "2 Chronicles 1–4",
+  "reading_ta": "2 நாளாகமம் 1–4",
+  "chapters": [
+   [
+    13,
+    0
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    13,
+    2
+   ],
+   [
+    13,
+    3
+   ]
+  ],
+  "words": 2260
+ },
+ {
+  "day": 144,
+  "date": "2027-05-24",
+  "weekday": "Mon",
+  "reading_en": "2 Chronicles 5–6",
+  "reading_ta": "2 நாளாகமம் 5–6",
+  "chapters": [
+   [
+    13,
+    4
+   ],
+   [
+    13,
+    5
+   ]
+  ],
+  "words": 1909
+ },
+ {
+  "day": 145,
+  "date": "2027-05-25",
+  "weekday": "Tue",
+  "reading_en": "2 Chronicles 7–9",
+  "reading_ta": "2 நாளாகமம் 7–9",
+  "chapters": [
+   [
+    13,
+    6
+   ],
+   [
+    13,
+    7
+   ],
+   [
+    13,
+    8
+   ]
+  ],
+  "words": 2180
+ },
+ {
+  "day": 146,
+  "date": "2027-05-26",
+  "weekday": "Wed",
+  "reading_en": "2 Chronicles 10–13",
+  "reading_ta": "2 நாளாகமம் 10–13",
+  "chapters": [
+   [
+    13,
+    9
+   ],
+   [
+    13,
+    10
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    13,
+    12
+   ]
+  ],
+  "words": 2183
+ },
+ {
+  "day": 147,
+  "date": "2027-05-27",
+  "weekday": "Thu",
+  "reading_en": "2 Chronicles 14–17",
+  "reading_ta": "2 நாளாகமம் 14–17",
+  "chapters": [
+   [
+    13,
+    13
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    13,
+    15
+   ],
+   [
+    13,
+    16
+   ]
+  ],
+  "words": 1918
+ },
+ {
+  "day": 148,
+  "date": "2027-05-28",
+  "weekday": "Fri",
+  "reading_en": "2 Chronicles 18–20",
+  "reading_ta": "2 நாளாகமம் 18–20",
+  "chapters": [
+   [
+    13,
+    17
+   ],
+   [
+    13,
+    18
+   ],
+   [
+    13,
+    19
+   ]
+  ],
+  "words": 2577
+ },
+ {
+  "day": 149,
+  "date": "2027-05-29",
+  "weekday": "Sat",
+  "reading_en": "2 Chronicles 21–23",
+  "reading_ta": "2 நாளாகமம் 21–23",
+  "chapters": [
+   [
+    13,
+    20
+   ],
+   [
+    13,
+    21
+   ],
+   [
+    13,
+    22
+   ]
+  ],
+  "words": 1866
+ },
+ {
+  "day": 150,
+  "date": "2027-05-30",
+  "weekday": "Sun",
+  "reading_en": "2 Chronicles 24–25",
+  "reading_ta": "2 நாளாகமம் 24–25",
+  "chapters": [
+   [
+    13,
+    23
+   ],
+   [
+    13,
+    24
+   ]
+  ],
+  "words": 1922
+ },
+ {
+  "day": 151,
+  "date": "2027-05-31",
+  "weekday": "Mon",
+  "reading_en": "2 Chronicles 26–28",
+  "reading_ta": "2 நாளாகமம் 26–28",
+  "chapters": [
+   [
+    13,
+    25
+   ],
+   [
+    13,
+    26
+   ],
+   [
+    13,
+    27
+   ]
+  ],
+  "words": 1878
+ },
+ {
+  "day": 152,
+  "date": "2027-06-01",
+  "weekday": "Tue",
+  "reading_en": "2 Chronicles 29–30",
+  "reading_ta": "2 நாளாகமம் 29–30",
+  "chapters": [
+   [
+    13,
+    28
+   ],
+   [
+    13,
+    29
+   ]
+  ],
+  "words": 2060
+ },
+ {
+  "day": 153,
+  "date": "2027-06-02",
+  "weekday": "Wed",
+  "reading_en": "2 Chronicles 31–32",
+  "reading_ta": "2 நாளாகமம் 31–32",
+  "chapters": [
+   [
+    13,
+    30
+   ],
+   [
+    13,
+    31
+   ]
+  ],
+  "words": 1853
+ },
+ {
+  "day": 154,
+  "date": "2027-06-03",
+  "weekday": "Thu",
+  "reading_en": "2 Chronicles 33–34",
+  "reading_ta": "2 நாளாகமம் 33–34",
+  "chapters": [
+   [
+    13,
+    32
+   ],
+   [
+    13,
+    33
+   ]
+  ],
+  "words": 2033
+ },
+ {
+  "day": 155,
+  "date": "2027-06-04",
+  "weekday": "Fri",
+  "reading_en": "2 Chronicles 35–36",
+  "reading_ta": "2 நாளாகமம் 35–36",
+  "chapters": [
+   [
+    13,
+    34
+   ],
+   [
+    13,
+    35
+   ]
+  ],
+  "words": 1653
+ },
+ {
+  "day": 156,
+  "date": "2027-06-05",
+  "weekday": "Sat",
+  "reading_en": "Ezra 1–4",
+  "reading_ta": "எஸ்றா 1–4",
+  "chapters": [
+   [
+    14,
+    0
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    14,
+    2
+   ],
+   [
+    14,
+    3
+   ]
+  ],
+  "words": 2700
+ },
+ {
+  "day": 157,
+  "date": "2027-06-06",
+  "weekday": "Sun",
+  "reading_en": "Ezra 5–7",
+  "reading_ta": "எஸ்றா 5–7",
+  "chapters": [
+   [
+    14,
+    4
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    14,
+    6
+   ]
+  ],
+  "words": 2234
+ },
+ {
+  "day": 158,
+  "date": "2027-06-07",
+  "weekday": "Mon",
+  "reading_en": "Ezra 8–10",
+  "reading_ta": "எஸ்றா 8–10",
+  "chapters": [
+   [
+    14,
+    7
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    14,
+    9
+   ]
+  ],
+  "words": 2539
+ },
+ {
+  "day": 159,
+  "date": "2027-06-08",
+  "weekday": "Tue",
+  "reading_en": "Nehemiah 1–3",
+  "reading_ta": "நெகேமியா 1–3",
+  "chapters": [
+   [
+    15,
+    0
+   ],
+   [
+    15,
+    1
+   ],
+   [
+    15,
+    2
+   ]
+  ],
+  "words": 2010
+ },
+ {
+  "day": 160,
+  "date": "2027-06-09",
+  "weekday": "Wed",
+  "reading_en": "Nehemiah 4–6",
+  "reading_ta": "நெகேமியா 4–6",
+  "chapters": [
+   [
+    15,
+    3
+   ],
+   [
+    15,
+    4
+   ],
+   [
+    15,
+    5
+   ]
+  ],
+  "words": 1965
+ },
+ {
+  "day": 161,
+  "date": "2027-06-10",
+  "weekday": "Thu",
+  "reading_en": "Nehemiah 7–8",
+  "reading_ta": "நெகேமியா 7–8",
+  "chapters": [
+   [
+    15,
+    6
+   ],
+   [
+    15,
+    7
+   ]
+  ],
+  "words": 1865
+ },
+ {
+  "day": 162,
+  "date": "2027-06-11",
+  "weekday": "Fri",
+  "reading_en": "Nehemiah 9–10",
+  "reading_ta": "நெகேமியா 9–10",
+  "chapters": [
+   [
+    15,
+    8
+   ],
+   [
+    15,
+    9
+   ]
+  ],
+  "words": 1987
+ },
+ {
+  "day": 163,
+  "date": "2027-06-12",
+  "weekday": "Sat",
+  "reading_en": "Nehemiah 11–13",
+  "reading_ta": "நெகேமியா 11–13",
+  "chapters": [
+   [
+    15,
+    10
+   ],
+   [
+    15,
+    11
+   ],
+   [
+    15,
+    12
+   ]
+  ],
+  "words": 2684
+ },
+ {
+  "day": 164,
+  "date": "2027-06-13",
+  "weekday": "Sun",
+  "reading_en": "Esther 1–3",
+  "reading_ta": "எஸ்தர் 1–3",
+  "chapters": [
+   [
+    16,
+    0
+   ],
+   [
+    16,
+    1
+   ],
+   [
+    16,
+    2
+   ]
+  ],
+  "words": 2082
+ },
+ {
+  "day": 165,
+  "date": "2027-06-14",
+  "weekday": "Mon",
+  "reading_en": "Esther 4–7",
+  "reading_ta": "எஸ்தர் 4–7",
+  "chapters": [
+   [
+    16,
+    3
+   ],
+   [
+    16,
+    4
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    16,
+    6
+   ]
+  ],
+  "words": 1837
+ },
+ {
+  "day": 166,
+  "date": "2027-06-15",
+  "weekday": "Tue",
+  "reading_en": "Esther 8–10",
+  "reading_ta": "எஸ்தர் 8–10",
+  "chapters": [
+   [
+    16,
+    7
+   ],
+   [
+    16,
+    8
+   ],
+   [
+    16,
+    9
+   ]
+  ],
+  "words": 1732
+ },
+ {
+  "day": 167,
+  "date": "2027-06-16",
+  "weekday": "Wed",
+  "reading_en": "Job 1–5",
+  "reading_ta": "யோபு 1–5",
+  "chapters": [
+   [
+    17,
+    0
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    17,
+    2
+   ],
+   [
+    17,
+    3
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "words": 2258
+ },
+ {
+  "day": 168,
+  "date": "2027-06-17",
+  "weekday": "Thu",
+  "reading_en": "Job 6–10",
+  "reading_ta": "யோபு 6–10",
+  "chapters": [
+   [
+    17,
+    5
+   ],
+   [
+    17,
+    6
+   ],
+   [
+    17,
+    7
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "words": 2171
+ },
+ {
+  "day": 169,
+  "date": "2027-06-18",
+  "weekday": "Fri",
+  "reading_en": "Job 11–16",
+  "reading_ta": "யோபு 11–16",
+  "chapters": [
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    17,
+    12
+   ],
+   [
+    17,
+    13
+   ],
+   [
+    17,
+    14
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "words": 2494
+ },
+ {
+  "day": 170,
+  "date": "2027-06-19",
+  "weekday": "Sat",
+  "reading_en": "Job 17–21",
+  "reading_ta": "யோபு 17–21",
+  "chapters": [
+   [
+    17,
+    16
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "words": 2128
+ },
+ {
+  "day": 171,
+  "date": "2027-06-20",
+  "weekday": "Sun",
+  "reading_en": "Job 22–28",
+  "reading_ta": "யோபு 22–28",
+  "chapters": [
+   [
+    17,
+    21
+   ],
+   [
+    17,
+    22
+   ],
+   [
+    17,
+    23
+   ],
+   [
+    17,
+    24
+   ],
+   [
+    17,
+    25
+   ],
+   [
+    17,
+    26
+   ],
+   [
+    17,
+    27
+   ]
+  ],
+  "words": 2376
+ },
+ {
+  "day": 172,
+  "date": "2027-06-21",
+  "weekday": "Mon",
+  "reading_en": "Job 29–32",
+  "reading_ta": "யோபு 29–32",
+  "chapters": [
+   [
+    17,
+    28
+   ],
+   [
+    17,
+    29
+   ],
+   [
+    17,
+    30
+   ],
+   [
+    17,
+    31
+   ]
+  ],
+  "words": 1991
+ },
+ {
+  "day": 173,
+  "date": "2027-06-22",
+  "weekday": "Tue",
+  "reading_en": "Job 33–37",
+  "reading_ta": "யோபு 33–37",
+  "chapters": [
+   [
+    17,
+    32
+   ],
+   [
+    17,
+    33
+   ],
+   [
+    17,
+    34
+   ],
+   [
+    17,
+    35
+   ],
+   [
+    17,
+    36
+   ]
+  ],
+  "words": 2299
+ },
+ {
+  "day": 174,
+  "date": "2027-06-23",
+  "weekday": "Wed",
+  "reading_en": "Job 38–42",
+  "reading_ta": "யோபு 38–42",
+  "chapters": [
+   [
+    17,
+    37
+   ],
+   [
+    17,
+    38
+   ],
+   [
+    17,
+    39
+   ],
+   [
+    17,
+    40
+   ],
+   [
+    17,
+    41
+   ]
+  ],
+  "words": 2458
+ },
+ {
+  "day": 175,
+  "date": "2027-06-24",
+  "weekday": "Thu",
+  "reading_en": "Psalms 1–10",
+  "reading_ta": "சங்கீதம் 1–10",
+  "chapters": [
+   [
+    18,
+    0
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    18,
+    2
+   ],
+   [
+    18,
+    3
+   ],
+   [
+    18,
+    4
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    18,
+    6
+   ],
+   [
+    18,
+    7
+   ],
+   [
+    18,
+    8
+   ],
+   [
+    18,
+    9
+   ]
+  ],
+  "words": 2287
+ },
+ {
+  "day": 176,
+  "date": "2027-06-25",
+  "weekday": "Fri",
+  "reading_en": "Psalms 11–18",
+  "reading_ta": "சங்கீதம் 11–18",
+  "chapters": [
+   [
+    18,
+    10
+   ],
+   [
+    18,
+    11
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    14
+   ],
+   [
+    18,
+    15
+   ],
+   [
+    18,
+    16
+   ],
+   [
+    18,
+    17
+   ]
+  ],
+  "words": 2089
+ },
+ {
+  "day": 177,
+  "date": "2027-06-26",
+  "weekday": "Sat",
+  "reading_en": "Psalms 19–26",
+  "reading_ta": "சங்கீதம் 19–26",
+  "chapters": [
+   [
+    18,
+    18
+   ],
+   [
+    18,
+    19
+   ],
+   [
+    18,
+    20
+   ],
+   [
+    18,
+    21
+   ],
+   [
+    18,
+    22
+   ],
+   [
+    18,
+    23
+   ],
+   [
+    18,
+    24
+   ],
+   [
+    18,
+    25
+   ]
+  ],
+  "words": 2093
+ },
+ {
+  "day": 178,
+  "date": "2027-06-27",
+  "weekday": "Sun",
+  "reading_en": "Psalms 27–33",
+  "reading_ta": "சங்கீதம் 27–33",
+  "chapters": [
+   [
+    18,
+    26
+   ],
+   [
+    18,
+    27
+   ],
+   [
+    18,
+    28
+   ],
+   [
+    18,
+    29
+   ],
+   [
+    18,
+    30
+   ],
+   [
+    18,
+    31
+   ],
+   [
+    18,
+    32
+   ]
+  ],
+  "words": 2078
+ },
+ {
+  "day": 179,
+  "date": "2027-06-28",
+  "weekday": "Mon",
+  "reading_en": "Psalms 34–38",
+  "reading_ta": "சங்கீதம் 34–38",
+  "chapters": [
+   [
+    18,
+    33
+   ],
+   [
+    18,
+    34
+   ],
+   [
+    18,
+    35
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    18,
+    37
+   ]
+  ],
+  "words": 2232
+ },
+ {
+  "day": 180,
+  "date": "2027-06-29",
+  "weekday": "Tue",
+  "reading_en": "Psalms 39–45",
+  "reading_ta": "சங்கீதம் 39–45",
+  "chapters": [
+   [
+    18,
+    38
+   ],
+   [
+    18,
+    39
+   ],
+   [
+    18,
+    40
+   ],
+   [
+    18,
+    41
+   ],
+   [
+    18,
+    42
+   ],
+   [
+    18,
+    43
+   ],
+   [
+    18,
+    44
+   ]
+  ],
+  "words": 2118
+ },
+ {
+  "day": 181,
+  "date": "2027-06-30",
+  "weekday": "Wed",
+  "reading_en": "Psalms 46–54",
+  "reading_ta": "சங்கீதம் 46–54",
+  "chapters": [
+   [
+    18,
+    45
+   ],
+   [
+    18,
+    46
+   ],
+   [
+    18,
+    47
+   ],
+   [
+    18,
+    48
+   ],
+   [
+    18,
+    49
+   ],
+   [
+    18,
+    50
+   ],
+   [
+    18,
+    51
+   ],
+   [
+    18,
+    52
+   ],
+   [
+    18,
+    53
+   ]
+  ],
+  "words": 2066
+ },
+ {
+  "day": 182,
+  "date": "2027-07-01",
+  "weekday": "Thu",
+  "reading_en": "Psalms 55–63",
+  "reading_ta": "சங்கீதம் 55–63",
+  "chapters": [
+   [
+    18,
+    54
+   ],
+   [
+    18,
+    55
+   ],
+   [
+    18,
+    56
+   ],
+   [
+    18,
+    57
+   ],
+   [
+    18,
+    58
+   ],
+   [
+    18,
+    59
+   ],
+   [
+    18,
+    60
+   ],
+   [
+    18,
+    61
+   ],
+   [
+    18,
+    62
+   ]
+  ],
+  "words": 2224
+ },
+ {
+  "day": 183,
+  "date": "2027-07-02",
+  "weekday": "Fri",
+  "reading_en": "Psalms 64–70",
+  "reading_ta": "சங்கீதம் 64–70",
+  "chapters": [
+   [
+    18,
+    63
+   ],
+   [
+    18,
+    64
+   ],
+   [
+    18,
+    65
+   ],
+   [
+    18,
+    66
+   ],
+   [
+    18,
+    67
+   ],
+   [
+    18,
+    68
+   ],
+   [
+    18,
+    69
+   ]
+  ],
+  "words": 2372
+ },
+ {
+  "day": 184,
+  "date": "2027-07-03",
+  "weekday": "Sat",
+  "reading_en": "Psalms 71–77",
+  "reading_ta": "சங்கீதம் 71–77",
+  "chapters": [
+   [
+    18,
+    70
+   ],
+   [
+    18,
+    71
+   ],
+   [
+    18,
+    72
+   ],
+   [
+    18,
+    73
+   ],
+   [
+    18,
+    74
+   ],
+   [
+    18,
+    75
+   ],
+   [
+    18,
+    76
+   ]
+  ],
+  "words": 2400
+ },
+ {
+  "day": 185,
+  "date": "2027-07-04",
+  "weekday": "Sun",
+  "reading_en": "Psalms 78–82",
+  "reading_ta": "சங்கீதம் 78–82",
+  "chapters": [
+   [
+    18,
+    77
+   ],
+   [
+    18,
+    78
+   ],
+   [
+    18,
+    79
+   ],
+   [
+    18,
+    80
+   ],
+   [
+    18,
+    81
+   ]
+  ],
+  "words": 2247
+ },
+ {
+  "day": 186,
+  "date": "2027-07-05",
+  "weekday": "Mon",
+  "reading_en": "Psalms 83–89",
+  "reading_ta": "சங்கீதம் 83–89",
+  "chapters": [
+   [
+    18,
+    82
+   ],
+   [
+    18,
+    83
+   ],
+   [
+    18,
+    84
+   ],
+   [
+    18,
+    85
+   ],
+   [
+    18,
+    86
+   ],
+   [
+    18,
+    87
+   ],
+   [
+    18,
+    88
+   ]
+  ],
+  "words": 2346
+ },
+ {
+  "day": 187,
+  "date": "2027-07-06",
+  "weekday": "Tue",
+  "reading_en": "Psalms 90–97",
+  "reading_ta": "சங்கீதம் 90–97",
+  "chapters": [
+   [
+    18,
+    89
+   ],
+   [
+    18,
+    90
+   ],
+   [
+    18,
+    91
+   ],
+   [
+    18,
+    92
+   ],
+   [
+    18,
+    93
+   ],
+   [
+    18,
+    94
+   ],
+   [
+    18,
+    95
+   ],
+   [
+    18,
+    96
+   ]
+  ],
+  "words": 1958
+ },
+ {
+  "day": 188,
+  "date": "2027-07-07",
+  "weekday": "Wed",
+  "reading_en": "Psalms 98–104",
+  "reading_ta": "சங்கீதம் 98–104",
+  "chapters": [
+   [
+    18,
+    97
+   ],
+   [
+    18,
+    98
+   ],
+   [
+    18,
+    99
+   ],
+   [
+    18,
+    100
+   ],
+   [
+    18,
+    101
+   ],
+   [
+    18,
+    102
+   ],
+   [
+    18,
+    103
+   ]
+  ],
+  "words": 2006
+ },
+ {
+  "day": 189,
+  "date": "2027-07-08",
+  "weekday": "Thu",
+  "reading_en": "Psalms 105–108",
+  "reading_ta": "சங்கீதம் 105–108",
+  "chapters": [
+   [
+    18,
+    104
+   ],
+   [
+    18,
+    105
+   ],
+   [
+    18,
+    106
+   ],
+   [
+    18,
+    107
+   ]
+  ],
+  "words": 2307
+ },
+ {
+  "day": 190,
+  "date": "2027-07-09",
+  "weekday": "Fri",
+  "reading_en": "Psalms 109–118",
+  "reading_ta": "சங்கீதம் 109–118",
+  "chapters": [
+   [
+    18,
+    108
+   ],
+   [
+    18,
+    109
+   ],
+   [
+    18,
+    110
+   ],
+   [
+    18,
+    111
+   ],
+   [
+    18,
+    112
+   ],
+   [
+    18,
+    113
+   ],
+   [
+    18,
+    114
+   ],
+   [
+    18,
+    115
+   ],
+   [
+    18,
+    116
+   ],
+   [
+    18,
+    117
+   ]
+  ],
+  "words": 2379
+ },
+ {
+  "day": 191,
+  "date": "2027-07-10",
+  "weekday": "Sat",
+  "reading_en": "Psalms 119–120",
+  "reading_ta": "சங்கீதம் 119–120",
+  "chapters": [
+   [
+    18,
+    118
+   ],
+   [
+    18,
+    119
+   ]
+  ],
+  "words": 2540
+ },
+ {
+  "day": 192,
+  "date": "2027-07-11",
+  "weekday": "Sun",
+  "reading_en": "Psalms 121–132",
+  "reading_ta": "சங்கீதம் 121–132",
+  "chapters": [
+   [
+    18,
+    120
+   ],
+   [
+    18,
+    121
+   ],
+   [
+    18,
+    122
+   ],
+   [
+    18,
+    123
+   ],
+   [
+    18,
+    124
+   ],
+   [
+    18,
+    125
+   ],
+   [
+    18,
+    126
+   ],
+   [
+    18,
+    127
+   ],
+   [
+    18,
+    128
+   ],
+   [
+    18,
+    129
+   ],
+   [
+    18,
+    130
+   ],
+   [
+    18,
+    131
+   ]
+  ],
+  "words": 1457
+ },
+ {
+  "day": 193,
+  "date": "2027-07-12",
+  "weekday": "Mon",
+  "reading_en": "Psalms 133–141",
+  "reading_ta": "சங்கீதம் 133–141",
+  "chapters": [
+   [
+    18,
+    132
+   ],
+   [
+    18,
+    133
+   ],
+   [
+    18,
+    134
+   ],
+   [
+    18,
+    135
+   ],
+   [
+    18,
+    136
+   ],
+   [
+    18,
+    137
+   ],
+   [
+    18,
+    138
+   ],
+   [
+    18,
+    139
+   ],
+   [
+    18,
+    140
+   ]
+  ],
+  "words": 2028
+ },
+ {
+  "day": 194,
+  "date": "2027-07-13",
+  "weekday": "Tue",
+  "reading_en": "Psalms 142–150",
+  "reading_ta": "சங்கீதம் 142–150",
+  "chapters": [
+   [
+    18,
+    141
+   ],
+   [
+    18,
+    142
+   ],
+   [
+    18,
+    143
+   ],
+   [
+    18,
+    144
+   ],
+   [
+    18,
+    145
+   ],
+   [
+    18,
+    146
+   ],
+   [
+    18,
+    147
+   ],
+   [
+    18,
+    148
+   ],
+   [
+    18,
+    149
+   ]
+  ],
+  "words": 1976
+ },
+ {
+  "day": 195,
+  "date": "2027-07-14",
+  "weekday": "Wed",
+  "reading_en": "Proverbs 1–5",
+  "reading_ta": "நீதிமொழிகள் 1–5",
+  "chapters": [
+   [
+    19,
+    0
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    19,
+    2
+   ],
+   [
+    19,
+    3
+   ],
+   [
+    19,
+    4
+   ]
+  ],
+  "words": 2154
+ },
+ {
+  "day": 196,
+  "date": "2027-07-15",
+  "weekday": "Thu",
+  "reading_en": "Proverbs 6–10",
+  "reading_ta": "நீதிமொழிகள் 6–10",
+  "chapters": [
+   [
+    19,
+    5
+   ],
+   [
+    19,
+    6
+   ],
+   [
+    19,
+    7
+   ],
+   [
+    19,
+    8
+   ],
+   [
+    19,
+    9
+   ]
+  ],
+  "words": 2342
+ },
+ {
+  "day": 197,
+  "date": "2027-07-16",
+  "weekday": "Fri",
+  "reading_en": "Proverbs 11–14",
+  "reading_ta": "நீதிமொழிகள் 11–14",
+  "chapters": [
+   [
+    19,
+    10
+   ],
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "words": 1981
+ },
+ {
+  "day": 198,
+  "date": "2027-07-17",
+  "weekday": "Sat",
+  "reading_en": "Proverbs 15–19",
+  "reading_ta": "நீதிமொழிகள் 15–19",
+  "chapters": [
+   [
+    19,
+    14
+   ],
+   [
+    19,
+    15
+   ],
+   [
+    19,
+    16
+   ],
+   [
+    19,
+    17
+   ],
+   [
+    19,
+    18
+   ]
+  ],
+  "words": 2473
+ },
+ {
+  "day": 199,
+  "date": "2027-07-18",
+  "weekday": "Sun",
+  "reading_en": "Proverbs 20–23",
+  "reading_ta": "நீதிமொழிகள் 20–23",
+  "chapters": [
+   [
+    19,
+    19
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    19,
+    21
+   ],
+   [
+    19,
+    22
+   ]
+  ],
+  "words": 2070
+ },
+ {
+  "day": 200,
+  "date": "2027-07-19",
+  "weekday": "Mon",
+  "reading_en": "Proverbs 24–27",
+  "reading_ta": "நீதிமொழிகள் 24–27",
+  "chapters": [
+   [
+    19,
+    23
+   ],
+   [
+    19,
+    24
+   ],
+   [
+    19,
+    25
+   ],
+   [
+    19,
+    26
+   ]
+  ],
+  "words": 2028
+ },
+ {
+  "day": 201,
+  "date": "2027-07-20",
+  "weekday": "Tue",
+  "reading_en": "Proverbs 28–31",
+  "reading_ta": "நீதிமொழிகள் 28–31",
+  "chapters": [
+   [
+    19,
+    27
+   ],
+   [
+    19,
+    28
+   ],
+   [
+    19,
+    29
+   ],
+   [
+    19,
+    30
+   ]
+  ],
+  "words": 2070
+ },
+ {
+  "day": 202,
+  "date": "2027-07-21",
+  "weekday": "Wed",
+  "reading_en": "Ecclesiastes 1–4",
+  "reading_ta": "பிரசங்கி 1–4",
+  "chapters": [
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    20,
+    2
+   ],
+   [
+    20,
+    3
+   ]
+  ],
+  "words": 2017
+ },
+ {
+  "day": 203,
+  "date": "2027-07-22",
+  "weekday": "Thu",
+  "reading_en": "Ecclesiastes 5–8",
+  "reading_ta": "பிரசங்கி 5–8",
+  "chapters": [
+   [
+    20,
+    4
+   ],
+   [
+    20,
+    5
+   ],
+   [
+    20,
+    6
+   ],
+   [
+    20,
+    7
+   ]
+  ],
+  "words": 1975
+ },
+ {
+  "day": 204,
+  "date": "2027-07-23",
+  "weekday": "Fri",
+  "reading_en": "Ecclesiastes 9–12",
+  "reading_ta": "பிரசங்கி 9–12",
+  "chapters": [
+   [
+    20,
+    8
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    20,
+    10
+   ],
+   [
+    20,
+    11
+   ]
+  ],
+  "words": 1604
+ },
+ {
+  "day": 205,
+  "date": "2027-07-24",
+  "weekday": "Sat",
+  "reading_en": "Song of Solomon 1–8",
+  "reading_ta": "உன்னதப்பாட்டு 1–8",
+  "chapters": [
+   [
+    21,
+    0
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    21,
+    2
+   ],
+   [
+    21,
+    3
+   ],
+   [
+    21,
+    4
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    21,
+    6
+   ],
+   [
+    21,
+    7
+   ]
+  ],
+  "words": 2667
+ },
+ {
+  "day": 206,
+  "date": "2027-07-25",
+  "weekday": "Sun",
+  "reading_en": "Isaiah 1–4",
+  "reading_ta": "ஏசாயா 1–4",
+  "chapters": [
+   [
+    22,
+    0
+   ],
+   [
+    22,
+    1
+   ],
+   [
+    22,
+    2
+   ],
+   [
+    22,
+    3
+   ]
+  ],
+  "words": 2136
+ },
+ {
+  "day": 207,
+  "date": "2027-07-26",
+  "weekday": "Mon",
+  "reading_en": "Isaiah 5–7",
+  "reading_ta": "ஏசாயா 5–7",
+  "chapters": [
+   [
+    22,
+    4
+   ],
+   [
+    22,
+    5
+   ],
+   [
+    22,
+    6
+   ]
+  ],
+  "words": 1933
+ },
+ {
+  "day": 208,
+  "date": "2027-07-27",
+  "weekday": "Tue",
+  "reading_en": "Isaiah 8–10",
+  "reading_ta": "ஏசாயா 8–10",
+  "chapters": [
+   [
+    22,
+    7
+   ],
+   [
+    22,
+    8
+   ],
+   [
+    22,
+    9
+   ]
+  ],
+  "words": 2088
+ },
+ {
+  "day": 209,
+  "date": "2027-07-28",
+  "weekday": "Wed",
+  "reading_en": "Isaiah 11–14",
+  "reading_ta": "ஏசாயா 11–14",
+  "chapters": [
+   [
+    22,
+    10
+   ],
+   [
+    22,
+    11
+   ],
+   [
+    22,
+    12
+   ],
+   [
+    22,
+    13
+   ]
+  ],
+  "words": 2095
+ },
+ {
+  "day": 210,
+  "date": "2027-07-29",
+  "weekday": "Thu",
+  "reading_en": "Isaiah 15–20",
+  "reading_ta": "ஏசாயா 15–20",
+  "chapters": [
+   [
+    22,
+    14
+   ],
+   [
+    22,
+    15
+   ],
+   [
+    22,
+    16
+   ],
+   [
+    22,
+    17
+   ],
+   [
+    22,
+    18
+   ],
+   [
+    22,
+    19
+   ]
+  ],
+  "words": 2271
+ },
+ {
+  "day": 211,
+  "date": "2027-07-30",
+  "weekday": "Fri",
+  "reading_en": "Isaiah 21–24",
+  "reading_ta": "ஏசாயா 21–24",
+  "chapters": [
+   [
+    22,
+    20
+   ],
+   [
+    22,
+    21
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    22,
+    23
+   ]
+  ],
+  "words": 2164
+ },
+ {
+  "day": 212,
+  "date": "2027-07-31",
+  "weekday": "Sat",
+  "reading_en": "Isaiah 25–28",
+  "reading_ta": "ஏசாயா 25–28",
+  "chapters": [
+   [
+    22,
+    24
+   ],
+   [
+    22,
+    25
+   ],
+   [
+    22,
+    26
+   ],
+   [
+    22,
+    27
+   ]
+  ],
+  "words": 2165
+ },
+ {
+  "day": 213,
+  "date": "2027-08-01",
+  "weekday": "Sun",
+  "reading_en": "Isaiah 29–31",
+  "reading_ta": "ஏசாயா 29–31",
+  "chapters": [
+   [
+    22,
+    28
+   ],
+   [
+    22,
+    29
+   ],
+   [
+    22,
+    30
+   ]
+  ],
+  "words": 2134
+ },
+ {
+  "day": 214,
+  "date": "2027-08-02",
+  "weekday": "Mon",
+  "reading_en": "Isaiah 32–36",
+  "reading_ta": "ஏசாயா 32–36",
+  "chapters": [
+   [
+    22,
+    31
+   ],
+   [
+    22,
+    32
+   ],
+   [
+    22,
+    33
+   ],
+   [
+    22,
+    34
+   ],
+   [
+    22,
+    35
+   ]
+  ],
+  "words": 2519
+ },
+ {
+  "day": 215,
+  "date": "2027-08-03",
+  "weekday": "Tue",
+  "reading_en": "Isaiah 37–39",
+  "reading_ta": "ஏசாயா 37–39",
+  "chapters": [
+   [
+    22,
+    36
+   ],
+   [
+    22,
+    37
+   ],
+   [
+    22,
+    38
+   ]
+  ],
+  "words": 2015
+ },
+ {
+  "day": 216,
+  "date": "2027-08-04",
+  "weekday": "Wed",
+  "reading_en": "Isaiah 40–42",
+  "reading_ta": "ஏசாயா 40–42",
+  "chapters": [
+   [
+    22,
+    39
+   ],
+   [
+    22,
+    40
+   ],
+   [
+    22,
+    41
+   ]
+  ],
+  "words": 2296
+ },
+ {
+  "day": 217,
+  "date": "2027-08-05",
+  "weekday": "Thu",
+  "reading_en": "Isaiah 43–45",
+  "reading_ta": "ஏசாயா 43–45",
+  "chapters": [
+   [
+    22,
+    42
+   ],
+   [
+    22,
+    43
+   ],
+   [
+    22,
+    44
+   ]
+  ],
+  "words": 2400
+ },
+ {
+  "day": 218,
+  "date": "2027-08-06",
+  "weekday": "Fri",
+  "reading_en": "Isaiah 46–49",
+  "reading_ta": "ஏசாயா 46–49",
+  "chapters": [
+   [
+    22,
+    45
+   ],
+   [
+    22,
+    46
+   ],
+   [
+    22,
+    47
+   ],
+   [
+    22,
+    48
+   ]
+  ],
+  "words": 2330
+ },
+ {
+  "day": 219,
+  "date": "2027-08-07",
+  "weekday": "Sat",
+  "reading_en": "Isaiah 50–53",
+  "reading_ta": "ஏசாயா 50–53",
+  "chapters": [
+   [
+    22,
+    49
+   ],
+   [
+    22,
+    50
+   ],
+   [
+    22,
+    51
+   ],
+   [
+    22,
+    52
+   ]
+  ],
+  "words": 1941
+ },
+ {
+  "day": 220,
+  "date": "2027-08-08",
+  "weekday": "Sun",
+  "reading_en": "Isaiah 54–58",
+  "reading_ta": "ஏசாயா 54–58",
+  "chapters": [
+   [
+    22,
+    53
+   ],
+   [
+    22,
+    54
+   ],
+   [
+    22,
+    55
+   ],
+   [
+    22,
+    56
+   ],
+   [
+    22,
+    57
+   ]
+  ],
+  "words": 2366
+ },
+ {
+  "day": 221,
+  "date": "2027-08-09",
+  "weekday": "Mon",
+  "reading_en": "Isaiah 59–62",
+  "reading_ta": "ஏசாயா 59–62",
+  "chapters": [
+   [
+    22,
+    58
+   ],
+   [
+    22,
+    59
+   ],
+   [
+    22,
+    60
+   ],
+   [
+    22,
+    61
+   ]
+  ],
+  "words": 2015
+ },
+ {
+  "day": 222,
+  "date": "2027-08-10",
+  "weekday": "Tue",
+  "reading_en": "Isaiah 63–66",
+  "reading_ta": "ஏசாயா 63–66",
+  "chapters": [
+   [
+    22,
+    62
+   ],
+   [
+    22,
+    63
+   ],
+   [
+    22,
+    64
+   ],
+   [
+    22,
+    65
+   ]
+  ],
+  "words": 2439
+ },
+ {
+  "day": 223,
+  "date": "2027-08-11",
+  "weekday": "Wed",
+  "reading_en": "Jeremiah 1–3",
+  "reading_ta": "எரேமியா 1–3",
+  "chapters": [
+   [
+    23,
+    0
+   ],
+   [
+    23,
+    1
+   ],
+   [
+    23,
+    2
+   ]
+  ],
+  "words": 2378
+ },
+ {
+  "day": 224,
+  "date": "2027-08-12",
+  "weekday": "Thu",
+  "reading_en": "Jeremiah 4–5",
+  "reading_ta": "எரேமியா 4–5",
+  "chapters": [
+   [
+    23,
+    3
+   ],
+   [
+    23,
+    4
+   ]
+  ],
+  "words": 1759
+ },
+ {
+  "day": 225,
+  "date": "2027-08-13",
+  "weekday": "Fri",
+  "reading_en": "Jeremiah 6–8",
+  "reading_ta": "எரேமியா 6–8",
+  "chapters": [
+   [
+    23,
+    5
+   ],
+   [
+    23,
+    6
+   ],
+   [
+    23,
+    7
+   ]
+  ],
+  "words": 2534
+ },
+ {
+  "day": 226,
+  "date": "2027-08-14",
+  "weekday": "Sat",
+  "reading_en": "Jeremiah 9–11",
+  "reading_ta": "எரேமியா 9–11",
+  "chapters": [
+   [
+    23,
+    8
+   ],
+   [
+    23,
+    9
+   ],
+   [
+    23,
+    10
+   ]
+  ],
+  "words": 2220
+ },
+ {
+  "day": 227,
+  "date": "2027-08-15",
+  "weekday": "Sun",
+  "reading_en": "Jeremiah 12–14",
+  "reading_ta": "எரேமியா 12–14",
+  "chapters": [
+   [
+    23,
+    11
+   ],
+   [
+    23,
+    12
+   ],
+   [
+    23,
+    13
+   ]
+  ],
+  "words": 1990
+ },
+ {
+  "day": 228,
+  "date": "2027-08-16",
+  "weekday": "Mon",
+  "reading_en": "Jeremiah 15–17",
+  "reading_ta": "எரேமியா 15–17",
+  "chapters": [
+   [
+    23,
+    14
+   ],
+   [
+    23,
+    15
+   ],
+   [
+    23,
+    16
+   ]
+  ],
+  "words": 2260
+ },
+ {
+  "day": 229,
+  "date": "2027-08-17",
+  "weekday": "Tue",
+  "reading_en": "Jeremiah 18–21",
+  "reading_ta": "எரேமியா 18–21",
+  "chapters": [
+   [
+    23,
+    17
+   ],
+   [
+    23,
+    18
+   ],
+   [
+    23,
+    19
+   ],
+   [
+    23,
+    20
+   ]
+  ],
+  "words": 2324
+ },
+ {
+  "day": 230,
+  "date": "2027-08-18",
+  "weekday": "Wed",
+  "reading_en": "Jeremiah 22–23",
+  "reading_ta": "எரேமியா 22–23",
+  "chapters": [
+   [
+    23,
+    21
+   ],
+   [
+    23,
+    22
+   ]
+  ],
+  "words": 2064
+ },
+ {
+  "day": 231,
+  "date": "2027-08-19",
+  "weekday": "Thu",
+  "reading_en": "Jeremiah 24–26",
+  "reading_ta": "எரேமியா 24–26",
+  "chapters": [
+   [
+    23,
+    23
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    23,
+    25
+   ]
+  ],
+  "words": 2335
+ },
+ {
+  "day": 232,
+  "date": "2027-08-20",
+  "weekday": "Fri",
+  "reading_en": "Jeremiah 27–29",
+  "reading_ta": "எரேமியா 27–29",
+  "chapters": [
+   [
+    23,
+    26
+   ],
+   [
+    23,
+    27
+   ],
+   [
+    23,
+    28
+   ]
+  ],
+  "words": 2338
+ },
+ {
+  "day": 233,
+  "date": "2027-08-21",
+  "weekday": "Sat",
+  "reading_en": "Jeremiah 30–31",
+  "reading_ta": "எரேமியா 30–31",
+  "chapters": [
+   [
+    23,
+    29
+   ],
+   [
+    23,
+    30
+   ]
+  ],
+  "words": 2049
+ },
+ {
+  "day": 234,
+  "date": "2027-08-22",
+  "weekday": "Sun",
+  "reading_en": "Jeremiah 32–33",
+  "reading_ta": "எரேமியா 32–33",
+  "chapters": [
+   [
+    23,
+    31
+   ],
+   [
+    23,
+    32
+   ]
+  ],
+  "words": 2311
+ },
+ {
+  "day": 235,
+  "date": "2027-08-23",
+  "weekday": "Mon",
+  "reading_en": "Jeremiah 34–36",
+  "reading_ta": "எரேமியா 34–36",
+  "chapters": [
+   [
+    23,
+    33
+   ],
+   [
+    23,
+    34
+   ],
+   [
+    23,
+    35
+   ]
+  ],
+  "words": 2616
+ },
+ {
+  "day": 236,
+  "date": "2027-08-24",
+  "weekday": "Tue",
+  "reading_en": "Jeremiah 37–39",
+  "reading_ta": "எரேமியா 37–39",
+  "chapters": [
+   [
+    23,
+    36
+   ],
+   [
+    23,
+    37
+   ],
+   [
+    23,
+    38
+   ]
+  ],
+  "words": 2152
+ },
+ {
+  "day": 237,
+  "date": "2027-08-25",
+  "weekday": "Wed",
+  "reading_en": "Jeremiah 40–42",
+  "reading_ta": "எரேமியா 40–42",
+  "chapters": [
+   [
+    23,
+    39
+   ],
+   [
+    23,
+    40
+   ],
+   [
+    23,
+    41
+   ]
+  ],
+  "words": 2130
+ },
+ {
+  "day": 238,
+  "date": "2027-08-26",
+  "weekday": "Thu",
+  "reading_en": "Jeremiah 43–45",
+  "reading_ta": "எரேமியா 43–45",
+  "chapters": [
+   [
+    23,
+    42
+   ],
+   [
+    23,
+    43
+   ],
+   [
+    23,
+    44
+   ]
+  ],
+  "words": 1855
+ },
+ {
+  "day": 239,
+  "date": "2027-08-27",
+  "weekday": "Fri",
+  "reading_en": "Jeremiah 46–48",
+  "reading_ta": "எரேமியா 46–48",
+  "chapters": [
+   [
+    23,
+    45
+   ],
+   [
+    23,
+    46
+   ],
+   [
+    23,
+    47
+   ]
+  ],
+  "words": 2228
+ },
+ {
+  "day": 240,
+  "date": "2027-08-28",
+  "weekday": "Sat",
+  "reading_en": "Jeremiah 49–50",
+  "reading_ta": "எரேமியா 49–50",
+  "chapters": [
+   [
+    23,
+    48
+   ],
+   [
+    23,
+    49
+   ]
+  ],
+  "words": 2677
+ },
+ {
+  "day": 241,
+  "date": "2027-08-29",
+  "weekday": "Sun",
+  "reading_en": "Jeremiah 51–52",
+  "reading_ta": "எரேமியா 51–52",
+  "chapters": [
+   [
+    23,
+    50
+   ],
+   [
+    23,
+    51
+   ]
+  ],
+  "words": 2947
+ },
+ {
+  "day": 242,
+  "date": "2027-08-30",
+  "weekday": "Mon",
+  "reading_en": "Lamentations 1–2",
+  "reading_ta": "புலம்பல் 1–2",
+  "chapters": [
+   [
+    24,
+    0
+   ],
+   [
+    24,
+    1
+   ]
+  ],
+  "words": 1649
+ },
+ {
+  "day": 243,
+  "date": "2027-08-31",
+  "weekday": "Tue",
+  "reading_en": "Lamentations 3–5",
+  "reading_ta": "புலம்பல் 3–5",
+  "chapters": [
+   [
+    24,
+    2
+   ],
+   [
+    24,
+    3
+   ],
+   [
+    24,
+    4
+   ]
+  ],
+  "words": 1784
+ },
+ {
+  "day": 244,
+  "date": "2027-09-01",
+  "weekday": "Wed",
+  "reading_en": "Ezekiel 1–3",
+  "reading_ta": "எசேக்கியேல் 1–3",
+  "chapters": [
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    2
+   ]
+  ],
+  "words": 1960
+ },
+ {
+  "day": 245,
+  "date": "2027-09-02",
+  "weekday": "Thu",
+  "reading_en": "Ezekiel 4–7",
+  "reading_ta": "எசேக்கியேல் 4–7",
+  "chapters": [
+   [
+    25,
+    3
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    6
+   ]
+  ],
+  "words": 2404
+ },
+ {
+  "day": 246,
+  "date": "2027-09-03",
+  "weekday": "Fri",
+  "reading_en": "Ezekiel 8–11",
+  "reading_ta": "எசேக்கியேல் 8–11",
+  "chapters": [
+   [
+    25,
+    7
+   ],
+   [
+    25,
+    8
+   ],
+   [
+    25,
+    9
+   ],
+   [
+    25,
+    10
+   ]
+  ],
+  "words": 2453
+ },
+ {
+  "day": 247,
+  "date": "2027-09-04",
+  "weekday": "Sat",
+  "reading_en": "Ezekiel 12–14",
+  "reading_ta": "எசேக்கியேல் 12–14",
+  "chapters": [
+   [
+    25,
+    11
+   ],
+   [
+    25,
+    12
+   ],
+   [
+    25,
+    13
+   ]
+  ],
+  "words": 2324
+ },
+ {
+  "day": 248,
+  "date": "2027-09-05",
+  "weekday": "Sun",
+  "reading_en": "Ezekiel 15–16",
+  "reading_ta": "எசேக்கியேல் 15–16",
+  "chapters": [
+   [
+    25,
+    14
+   ],
+   [
+    25,
+    15
+   ]
+  ],
+  "words": 2046
+ },
+ {
+  "day": 249,
+  "date": "2027-09-06",
+  "weekday": "Mon",
+  "reading_en": "Ezekiel 17–19",
+  "reading_ta": "எசேக்கியேல் 17–19",
+  "chapters": [
+   [
+    25,
+    16
+   ],
+   [
+    25,
+    17
+   ],
+   [
+    25,
+    18
+   ]
+  ],
+  "words": 2067
+ },
+ {
+  "day": 250,
+  "date": "2027-09-07",
+  "weekday": "Tue",
+  "reading_en": "Ezekiel 20–21",
+  "reading_ta": "எசேக்கியேல் 20–21",
+  "chapters": [
+   [
+    25,
+    19
+   ],
+   [
+    25,
+    20
+   ]
+  ],
+  "words": 2582
+ },
+ {
+  "day": 251,
+  "date": "2027-09-08",
+  "weekday": "Wed",
+  "reading_en": "Ezekiel 22–23",
+  "reading_ta": "எசேக்கியேல் 22–23",
+  "chapters": [
+   [
+    25,
+    21
+   ],
+   [
+    25,
+    22
+   ]
+  ],
+  "words": 2184
+ },
+ {
+  "day": 252,
+  "date": "2027-09-09",
+  "weekday": "Thu",
+  "reading_en": "Ezekiel 24–26",
+  "reading_ta": "எசேக்கியேல் 24–26",
+  "chapters": [
+   [
+    25,
+    23
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    25,
+    25
+   ]
+  ],
+  "words": 2038
+ },
+ {
+  "day": 253,
+  "date": "2027-09-10",
+  "weekday": "Fri",
+  "reading_en": "Ezekiel 27–29",
+  "reading_ta": "எசேக்கியேல் 27–29",
+  "chapters": [
+   [
+    25,
+    26
+   ],
+   [
+    25,
+    27
+   ],
+   [
+    25,
+    28
+   ]
+  ],
+  "words": 2456
+ },
+ {
+  "day": 254,
+  "date": "2027-09-11",
+  "weekday": "Sat",
+  "reading_en": "Ezekiel 30–32",
+  "reading_ta": "எசேக்கியேல் 30–32",
+  "chapters": [
+   [
+    25,
+    29
+   ],
+   [
+    25,
+    30
+   ],
+   [
+    25,
+    31
+   ]
+  ],
+  "words": 2542
+ },
+ {
+  "day": 255,
+  "date": "2027-09-12",
+  "weekday": "Sun",
+  "reading_en": "Ezekiel 33–35",
+  "reading_ta": "எசேக்கியேல் 33–35",
+  "chapters": [
+   [
+    25,
+    32
+   ],
+   [
+    25,
+    33
+   ],
+   [
+    25,
+    34
+   ]
+  ],
+  "words": 2461
+ },
+ {
+  "day": 256,
+  "date": "2027-09-13",
+  "weekday": "Mon",
+  "reading_en": "Ezekiel 36–37",
+  "reading_ta": "எசேக்கியேல் 36–37",
+  "chapters": [
+   [
+    25,
+    35
+   ],
+   [
+    25,
+    36
+   ]
+  ],
+  "words": 2086
+ },
+ {
+  "day": 257,
+  "date": "2027-09-14",
+  "weekday": "Tue",
+  "reading_en": "Ezekiel 38–39",
+  "reading_ta": "எசேக்கியேல் 38–39",
+  "chapters": [
+   [
+    25,
+    37
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "words": 1724
+ },
+ {
+  "day": 258,
+  "date": "2027-09-15",
+  "weekday": "Wed",
+  "reading_en": "Ezekiel 40–41",
+  "reading_ta": "எசேக்கியேல் 40–41",
+  "chapters": [
+   [
+    25,
+    39
+   ],
+   [
+    25,
+    40
+   ]
+  ],
+  "words": 2339
+ },
+ {
+  "day": 259,
+  "date": "2027-09-16",
+  "weekday": "Thu",
+  "reading_en": "Ezekiel 42–44",
+  "reading_ta": "எசேக்கியேல் 42–44",
+  "chapters": [
+   [
+    25,
+    41
+   ],
+   [
+    25,
+    42
+   ],
+   [
+    25,
+    43
+   ]
+  ],
+  "words": 2524
+ },
+ {
+  "day": 260,
+  "date": "2027-09-17",
+  "weekday": "Fri",
+  "reading_en": "Ezekiel 45–46",
+  "reading_ta": "எசேக்கியேல் 45–46",
+  "chapters": [
+   [
+    25,
+    44
+   ],
+   [
+    25,
+    45
+   ]
+  ],
+  "words": 1782
+ },
+ {
+  "day": 261,
+  "date": "2027-09-18",
+  "weekday": "Sat",
+  "reading_en": "Ezekiel 47–48",
+  "reading_ta": "எசேக்கியேல் 47–48",
+  "chapters": [
+   [
+    25,
+    46
+   ],
+   [
+    25,
+    47
+   ]
+  ],
+  "words": 1840
+ },
+ {
+  "day": 262,
+  "date": "2027-09-19",
+  "weekday": "Sun",
+  "reading_en": "Daniel 1–2",
+  "reading_ta": "தானியேல் 1–2",
+  "chapters": [
+   [
+    26,
+    0
+   ],
+   [
+    26,
+    1
+   ]
+  ],
+  "words": 2091
+ },
+ {
+  "day": 263,
+  "date": "2027-09-20",
+  "weekday": "Mon",
+  "reading_en": "Daniel 3–4",
+  "reading_ta": "தானியேல் 3–4",
+  "chapters": [
+   [
+    26,
+    2
+   ],
+   [
+    26,
+    3
+   ]
+  ],
+  "words": 2288
+ },
+ {
+  "day": 264,
+  "date": "2027-09-21",
+  "weekday": "Tue",
+  "reading_en": "Daniel 5–7",
+  "reading_ta": "தானியேல் 5–7",
+  "chapters": [
+   [
+    26,
+    4
+   ],
+   [
+    26,
+    5
+   ],
+   [
+    26,
+    6
+   ]
+  ],
+  "words": 2830
+ },
+ {
+  "day": 265,
+  "date": "2027-09-22",
+  "weekday": "Wed",
+  "reading_en": "Daniel 8–10",
+  "reading_ta": "தானியேல் 8–10",
+  "chapters": [
+   [
+    26,
+    7
+   ],
+   [
+    26,
+    8
+   ],
+   [
+    26,
+    9
+   ]
+  ],
+  "words": 2470
+ },
+ {
+  "day": 266,
+  "date": "2027-09-23",
+  "weekday": "Thu",
+  "reading_en": "Daniel 11–12",
+  "reading_ta": "தானியேல் 11–12",
+  "chapters": [
+   [
+    26,
+    10
+   ],
+   [
+    26,
+    11
+   ]
+  ],
+  "words": 1947
+ },
+ {
+  "day": 267,
+  "date": "2027-09-24",
+  "weekday": "Fri",
+  "reading_en": "Hosea 1–7",
+  "reading_ta": "ஓசியா 1–7",
+  "chapters": [
+   [
+    27,
+    0
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    27,
+    2
+   ],
+   [
+    27,
+    3
+   ],
+   [
+    27,
+    4
+   ],
+   [
+    27,
+    5
+   ],
+   [
+    27,
+    6
+   ]
+  ],
+  "words": 2690
+ },
+ {
+  "day": 268,
+  "date": "2027-09-25",
+  "weekday": "Sat",
+  "reading_en": "Hosea 8–14",
+  "reading_ta": "ஓசியா 8–14",
+  "chapters": [
+   [
+    27,
+    7
+   ],
+   [
+    27,
+    8
+   ],
+   [
+    27,
+    9
+   ],
+   [
+    27,
+    10
+   ],
+   [
+    27,
+    11
+   ],
+   [
+    27,
+    12
+   ],
+   [
+    27,
+    13
+   ]
+  ],
+  "words": 2518
+ },
+ {
+  "day": 269,
+  "date": "2027-09-26",
+  "weekday": "Sun",
+  "reading_en": "Joel 1–3",
+  "reading_ta": "யோவேல் 1–3",
+  "chapters": [
+   [
+    28,
+    0
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    28,
+    2
+   ]
+  ],
+  "words": 2049
+ },
+ {
+  "day": 270,
+  "date": "2027-09-27",
+  "weekday": "Mon",
+  "reading_en": "Amos 1–5",
+  "reading_ta": "ஆமோஸ் 1–5",
+  "chapters": [
+   [
+    29,
+    0
+   ],
+   [
+    29,
+    1
+   ],
+   [
+    29,
+    2
+   ],
+   [
+    29,
+    3
+   ],
+   [
+    29,
+    4
+   ]
+  ],
+  "words": 2429
+ },
+ {
+  "day": 271,
+  "date": "2027-09-28",
+  "weekday": "Tue",
+  "reading_en": "Amos 6–9",
+  "reading_ta": "ஆமோஸ் 6–9",
+  "chapters": [
+   [
+    29,
+    5
+   ],
+   [
+    29,
+    6
+   ],
+   [
+    29,
+    7
+   ],
+   [
+    29,
+    8
+   ]
+  ],
+  "words": 1851
+ },
+ {
+  "day": 272,
+  "date": "2027-09-29",
+  "weekday": "Wed",
+  "reading_en": "Obadiah; Jonah 1–4",
+  "reading_ta": "ஒபதியா; யோனா 1–4",
+  "chapters": [
+   [
+    30,
+    0
+   ],
+   [
+    31,
+    0
+   ],
+   [
+    31,
+    1
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    31,
+    3
+   ]
+  ],
+  "words": 2021
+ },
+ {
+  "day": 273,
+  "date": "2027-09-30",
+  "weekday": "Thu",
+  "reading_en": "Micah 1–4",
+  "reading_ta": "மீகா 1–4",
+  "chapters": [
+   [
+    32,
+    0
+   ],
+   [
+    32,
+    1
+   ],
+   [
+    32,
+    2
+   ],
+   [
+    32,
+    3
+   ]
+  ],
+  "words": 1694
+ },
+ {
+  "day": 274,
+  "date": "2027-10-01",
+  "weekday": "Fri",
+  "reading_en": "Micah 5–7",
+  "reading_ta": "மீகா 5–7",
+  "chapters": [
+   [
+    32,
+    4
+   ],
+   [
+    32,
+    5
+   ],
+   [
+    32,
+    6
+   ]
+  ],
+  "words": 1480
+ },
+ {
+  "day": 275,
+  "date": "2027-10-02",
+  "weekday": "Sat",
+  "reading_en": "Nahum 1–3",
+  "reading_ta": "நாகூம் 1–3",
+  "chapters": [
+   [
+    33,
+    0
+   ],
+   [
+    33,
+    1
+   ],
+   [
+    33,
+    2
+   ]
+  ],
+  "words": 1297
+ },
+ {
+  "day": 276,
+  "date": "2027-10-03",
+  "weekday": "Sun",
+  "reading_en": "Habakkuk 1–3",
+  "reading_ta": "ஆபகூக் 1–3",
+  "chapters": [
+   [
+    34,
+    0
+   ],
+   [
+    34,
+    1
+   ],
+   [
+    34,
+    2
+   ]
+  ],
+  "words": 1484
+ },
+ {
+  "day": 277,
+  "date": "2027-10-04",
+  "weekday": "Mon",
+  "reading_en": "Zephaniah 1–3",
+  "reading_ta": "செப்பனியா 1–3",
+  "chapters": [
+   [
+    35,
+    0
+   ],
+   [
+    35,
+    1
+   ],
+   [
+    35,
+    2
+   ]
+  ],
+  "words": 1638
+ },
+ {
+  "day": 278,
+  "date": "2027-10-05",
+  "weekday": "Tue",
+  "reading_en": "Haggai 1–2",
+  "reading_ta": "ஆகாய் 1–2",
+  "chapters": [
+   [
+    36,
+    0
+   ],
+   [
+    36,
+    1
+   ]
+  ],
+  "words": 1144
+ },
+ {
+  "day": 279,
+  "date": "2027-10-06",
+  "weekday": "Wed",
+  "reading_en": "Zechariah 1–6",
+  "reading_ta": "சகரியா 1–6",
+  "chapters": [
+   [
+    37,
+    0
+   ],
+   [
+    37,
+    1
+   ],
+   [
+    37,
+    2
+   ],
+   [
+    37,
+    3
+   ],
+   [
+    37,
+    4
+   ],
+   [
+    37,
+    5
+   ]
+  ],
+  "words": 2381
+ },
+ {
+  "day": 280,
+  "date": "2027-10-07",
+  "weekday": "Thu",
+  "reading_en": "Zechariah 7–10",
+  "reading_ta": "சகரியா 7–10",
+  "chapters": [
+   [
+    37,
+    6
+   ],
+   [
+    37,
+    7
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    37,
+    9
+   ]
+  ],
+  "words": 2048
+ },
+ {
+  "day": 281,
+  "date": "2027-10-08",
+  "weekday": "Fri",
+  "reading_en": "Zechariah 11–14",
+  "reading_ta": "சகரியா 11–14",
+  "chapters": [
+   [
+    37,
+    10
+   ],
+   [
+    37,
+    11
+   ],
+   [
+    37,
+    12
+   ],
+   [
+    37,
+    13
+   ]
+  ],
+  "words": 2068
+ },
+ {
+  "day": 282,
+  "date": "2027-10-09",
+  "weekday": "Sat",
+  "reading_en": "Malachi 1–4",
+  "reading_ta": "மல்கியா 1–4",
+  "chapters": [
+   [
+    38,
+    0
+   ],
+   [
+    38,
+    1
+   ],
+   [
+    38,
+    2
+   ],
+   [
+    38,
+    3
+   ]
+  ],
+  "words": 1796
+ },
+ {
+  "day": 283,
+  "date": "2027-10-10",
+  "weekday": "Sun",
+  "reading_en": "Matthew 1–4",
+  "reading_ta": "மத்தேயு 1–4",
+  "chapters": [
+   [
+    39,
+    0
+   ],
+   [
+    39,
+    1
+   ],
+   [
+    39,
+    2
+   ],
+   [
+    39,
+    3
+   ]
+  ],
+  "words": 2039
+ },
+ {
+  "day": 284,
+  "date": "2027-10-11",
+  "weekday": "Mon",
+  "reading_en": "Matthew 5–7",
+  "reading_ta": "மத்தேயு 5–7",
+  "chapters": [
+   [
+    39,
+    4
+   ],
+   [
+    39,
+    5
+   ],
+   [
+    39,
+    6
+   ]
+  ],
+  "words": 2506
+ },
+ {
+  "day": 285,
+  "date": "2027-10-12",
+  "weekday": "Tue",
+  "reading_en": "Matthew 8–10",
+  "reading_ta": "மத்தேயு 8–10",
+  "chapters": [
+   [
+    39,
+    7
+   ],
+   [
+    39,
+    8
+   ],
+   [
+    39,
+    9
+   ]
+  ],
+  "words": 2538
+ },
+ {
+  "day": 286,
+  "date": "2027-10-13",
+  "weekday": "Wed",
+  "reading_en": "Matthew 11–12",
+  "reading_ta": "மத்தேயு 11–12",
+  "chapters": [
+   [
+    39,
+    10
+   ],
+   [
+    39,
+    11
+   ]
+  ],
+  "words": 1842
+ },
+ {
+  "day": 287,
+  "date": "2027-10-14",
+  "weekday": "Thu",
+  "reading_en": "Matthew 13–14",
+  "reading_ta": "மத்தேயு 13–14",
+  "chapters": [
+   [
+    39,
+    12
+   ],
+   [
+    39,
+    13
+   ]
+  ],
+  "words": 2095
+ },
+ {
+  "day": 288,
+  "date": "2027-10-15",
+  "weekday": "Fri",
+  "reading_en": "Matthew 15–17",
+  "reading_ta": "மத்தேயு 15–17",
+  "chapters": [
+   [
+    39,
+    14
+   ],
+   [
+    39,
+    15
+   ],
+   [
+    39,
+    16
+   ]
+  ],
+  "words": 2097
+ },
+ {
+  "day": 289,
+  "date": "2027-10-16",
+  "weekday": "Sat",
+  "reading_en": "Matthew 18–20",
+  "reading_ta": "மத்தேயு 18–20",
+  "chapters": [
+   [
+    39,
+    17
+   ],
+   [
+    39,
+    18
+   ],
+   [
+    39,
+    19
+   ]
+  ],
+  "words": 2379
+ },
+ {
+  "day": 290,
+  "date": "2027-10-17",
+  "weekday": "Sun",
+  "reading_en": "Matthew 21–22",
+  "reading_ta": "மத்தேயு 21–22",
+  "chapters": [
+   [
+    39,
+    20
+   ],
+   [
+    39,
+    21
+   ]
+  ],
+  "words": 1966
+ },
+ {
+  "day": 291,
+  "date": "2027-10-18",
+  "weekday": "Mon",
+  "reading_en": "Matthew 23–24",
+  "reading_ta": "மத்தேயு 23–24",
+  "chapters": [
+   [
+    39,
+    22
+   ],
+   [
+    39,
+    23
+   ]
+  ],
+  "words": 1884
+ },
+ {
+  "day": 292,
+  "date": "2027-10-19",
+  "weekday": "Tue",
+  "reading_en": "Matthew 25–26",
+  "reading_ta": "மத்தேயு 25–26",
+  "chapters": [
+   [
+    39,
+    24
+   ],
+   [
+    39,
+    25
+   ]
+  ],
+  "words": 2633
+ },
+ {
+  "day": 293,
+  "date": "2027-10-20",
+  "weekday": "Wed",
+  "reading_en": "Matthew 27–28",
+  "reading_ta": "மத்தேயு 27–28",
+  "chapters": [
+   [
+    39,
+    26
+   ],
+   [
+    39,
+    27
+   ]
+  ],
+  "words": 1788
+ },
+ {
+  "day": 294,
+  "date": "2027-10-21",
+  "weekday": "Thu",
+  "reading_en": "Mark 1–3",
+  "reading_ta": "மாற்கு 1–3",
+  "chapters": [
+   [
+    40,
+    0
+   ],
+   [
+    40,
+    1
+   ],
+   [
+    40,
+    2
+   ]
+  ],
+  "words": 2322
+ },
+ {
+  "day": 295,
+  "date": "2027-10-22",
+  "weekday": "Fri",
+  "reading_en": "Mark 4–5",
+  "reading_ta": "மாற்கு 4–5",
+  "chapters": [
+   [
+    40,
+    3
+   ],
+   [
+    40,
+    4
+   ]
+  ],
+  "words": 1878
+ },
+ {
+  "day": 296,
+  "date": "2027-10-23",
+  "weekday": "Sat",
+  "reading_en": "Mark 6–7",
+  "reading_ta": "மாற்கு 6–7",
+  "chapters": [
+   [
+    40,
+    5
+   ],
+   [
+    40,
+    6
+   ]
+  ],
+  "words": 2139
+ },
+ {
+  "day": 297,
+  "date": "2027-10-24",
+  "weekday": "Sun",
+  "reading_en": "Mark 8–9",
+  "reading_ta": "மாற்கு 8–9",
+  "chapters": [
+   [
+    40,
+    7
+   ],
+   [
+    40,
+    8
+   ]
+  ],
+  "words": 2012
+ },
+ {
+  "day": 298,
+  "date": "2027-10-25",
+  "weekday": "Mon",
+  "reading_en": "Mark 10–11",
+  "reading_ta": "மாற்கு 10–11",
+  "chapters": [
+   [
+    40,
+    9
+   ],
+   [
+    40,
+    10
+   ]
+  ],
+  "words": 2008
+ },
+ {
+  "day": 299,
+  "date": "2027-10-26",
+  "weekday": "Tue",
+  "reading_en": "Mark 12–13",
+  "reading_ta": "மாற்கு 12–13",
+  "chapters": [
+   [
+    40,
+    11
+   ],
+   [
+    40,
+    12
+   ]
+  ],
+  "words": 1897
+ },
+ {
+  "day": 300,
+  "date": "2027-10-27",
+  "weekday": "Wed",
+  "reading_en": "Mark 14–16",
+  "reading_ta": "மாற்கு 14–16",
+  "chapters": [
+   [
+    40,
+    13
+   ],
+   [
+    40,
+    14
+   ],
+   [
+    40,
+    15
+   ]
+  ],
+  "words": 2969
+ },
+ {
+  "day": 301,
+  "date": "2027-10-28",
+  "weekday": "Thu",
+  "reading_en": "Luke 1–2",
+  "reading_ta": "லூக்கா 1–2",
+  "chapters": [
+   [
+    41,
+    0
+   ],
+   [
+    41,
+    1
+   ]
+  ],
+  "words": 2685
+ },
+ {
+  "day": 302,
+  "date": "2027-10-29",
+  "weekday": "Fri",
+  "reading_en": "Luke 3–4",
+  "reading_ta": "லூக்கா 3–4",
+  "chapters": [
+   [
+    41,
+    2
+   ],
+   [
+    41,
+    3
+   ]
+  ],
+  "words": 2038
+ },
+ {
+  "day": 303,
+  "date": "2027-10-30",
+  "weekday": "Sat",
+  "reading_en": "Luke 5–6",
+  "reading_ta": "லூக்கா 5–6",
+  "chapters": [
+   [
+    41,
+    4
+   ],
+   [
+    41,
+    5
+   ]
+  ],
+  "words": 2182
+ },
+ {
+  "day": 304,
+  "date": "2027-10-31",
+  "weekday": "Sun",
+  "reading_en": "Luke 7–8",
+  "reading_ta": "லூக்கா 7–8",
+  "chapters": [
+   [
+    41,
+    6
+   ],
+   [
+    41,
+    7
+   ]
+  ],
+  "words": 2653
+ },
+ {
+  "day": 305,
+  "date": "2027-11-01",
+  "weekday": "Mon",
+  "reading_en": "Luke 9–10",
+  "reading_ta": "லூக்கா 9–10",
+  "chapters": [
+   [
+    41,
+    8
+   ],
+   [
+    41,
+    9
+   ]
+  ],
+  "words": 2460
+ },
+ {
+  "day": 306,
+  "date": "2027-11-02",
+  "weekday": "Tue",
+  "reading_en": "Luke 11–12",
+  "reading_ta": "லூக்கா 11–12",
+  "chapters": [
+   [
+    41,
+    10
+   ],
+   [
+    41,
+    11
+   ]
+  ],
+  "words": 2744
+ },
+ {
+  "day": 307,
+  "date": "2027-11-03",
+  "weekday": "Wed",
+  "reading_en": "Luke 13–15",
+  "reading_ta": "லூக்கா 13–15",
+  "chapters": [
+   [
+    41,
+    12
+   ],
+   [
+    41,
+    13
+   ],
+   [
+    41,
+    14
+   ]
+  ],
+  "words": 2413
+ },
+ {
+  "day": 308,
+  "date": "2027-11-04",
+  "weekday": "Thu",
+  "reading_en": "Luke 16–18",
+  "reading_ta": "லூக்கா 16–18",
+  "chapters": [
+   [
+    41,
+    15
+   ],
+   [
+    41,
+    16
+   ],
+   [
+    41,
+    17
+   ]
+  ],
+  "words": 2444
+ },
+ {
+  "day": 309,
+  "date": "2027-11-05",
+  "weekday": "Fri",
+  "reading_en": "Luke 19–20",
+  "reading_ta": "லூக்கா 19–20",
+  "chapters": [
+   [
+    41,
+    18
+   ],
+   [
+    41,
+    19
+   ]
+  ],
+  "words": 2012
+ },
+ {
+  "day": 310,
+  "date": "2027-11-06",
+  "weekday": "Sat",
+  "reading_en": "Luke 21–22",
+  "reading_ta": "லூக்கா 21–22",
+  "chapters": [
+   [
+    41,
+    20
+   ],
+   [
+    41,
+    21
+   ]
+  ],
+  "words": 2223
+ },
+ {
+  "day": 311,
+  "date": "2027-11-07",
+  "weekday": "Sun",
+  "reading_en": "Luke 23–24",
+  "reading_ta": "லூக்கா 23–24",
+  "chapters": [
+   [
+    41,
+    22
+   ],
+   [
+    41,
+    23
+   ]
+  ],
+  "words": 2181
+ },
+ {
+  "day": 312,
+  "date": "2027-11-08",
+  "weekday": "Mon",
+  "reading_en": "John 1–3",
+  "reading_ta": "யோவான் 1–3",
+  "chapters": [
+   [
+    42,
+    0
+   ],
+   [
+    42,
+    1
+   ],
+   [
+    42,
+    2
+   ]
+  ],
+  "words": 2283
+ },
+ {
+  "day": 313,
+  "date": "2027-11-09",
+  "weekday": "Tue",
+  "reading_en": "John 4–5",
+  "reading_ta": "யோவான் 4–5",
+  "chapters": [
+   [
+    42,
+    3
+   ],
+   [
+    42,
+    4
+   ]
+  ],
+  "words": 2098
+ },
+ {
+  "day": 314,
+  "date": "2027-11-10",
+  "weekday": "Wed",
+  "reading_en": "John 6–7",
+  "reading_ta": "யோவான் 6–7",
+  "chapters": [
+   [
+    42,
+    5
+   ],
+   [
+    42,
+    6
+   ]
+  ],
+  "words": 2512
+ },
+ {
+  "day": 315,
+  "date": "2027-11-11",
+  "weekday": "Thu",
+  "reading_en": "John 8–9",
+  "reading_ta": "யோவான் 8–9",
+  "chapters": [
+   [
+    42,
+    7
+   ],
+   [
+    42,
+    8
+   ]
+  ],
+  "words": 2192
+ },
+ {
+  "day": 316,
+  "date": "2027-11-12",
+  "weekday": "Fri",
+  "reading_en": "John 10–11",
+  "reading_ta": "யோவான் 10–11",
+  "chapters": [
+   [
+    42,
+    9
+   ],
+   [
+    42,
+    10
+   ]
+  ],
+  "words": 1982
+ },
+ {
+  "day": 317,
+  "date": "2027-11-13",
+  "weekday": "Sat",
+  "reading_en": "John 12–13",
+  "reading_ta": "யோவான் 12–13",
+  "chapters": [
+   [
+    42,
+    11
+   ],
+   [
+    42,
+    12
+   ]
+  ],
+  "words": 1894
+ },
+ {
+  "day": 318,
+  "date": "2027-11-14",
+  "weekday": "Sun",
+  "reading_en": "John 14–16",
+  "reading_ta": "யோவான் 14–16",
+  "chapters": [
+   [
+    42,
+    13
+   ],
+   [
+    42,
+    14
+   ],
+   [
+    42,
+    15
+   ]
+  ],
+  "words": 2136
+ },
+ {
+  "day": 319,
+  "date": "2027-11-15",
+  "weekday": "Mon",
+  "reading_en": "John 17–18",
+  "reading_ta": "யோவான் 17–18",
+  "chapters": [
+   [
+    42,
+    16
+   ],
+   [
+    42,
+    17
+   ]
+  ],
+  "words": 1591
+ },
+ {
+  "day": 320,
+  "date": "2027-11-16",
+  "weekday": "Tue",
+  "reading_en": "John 19–21",
+  "reading_ta": "யோவான் 19–21",
+  "chapters": [
+   [
+    42,
+    18
+   ],
+   [
+    42,
+    19
+   ],
+   [
+    42,
+    20
+   ]
+  ],
+  "words": 2465
+ },
+ {
+  "day": 321,
+  "date": "2027-11-17",
+  "weekday": "Wed",
+  "reading_en": "Acts 1–3",
+  "reading_ta": "அப்போஸ்தலர் 1–3",
+  "chapters": [
+   [
+    43,
+    0
+   ],
+   [
+    43,
+    1
+   ],
+   [
+    43,
+    2
+   ]
+  ],
+  "words": 2324
+ },
+ {
+  "day": 322,
+  "date": "2027-11-18",
+  "weekday": "Thu",
+  "reading_en": "Acts 4–6",
+  "reading_ta": "அப்போஸ்தலர் 4–6",
+  "chapters": [
+   [
+    43,
+    3
+   ],
+   [
+    43,
+    4
+   ],
+   [
+    43,
+    5
+   ]
+  ],
+  "words": 2256
+ },
+ {
+  "day": 323,
+  "date": "2027-11-19",
+  "weekday": "Fri",
+  "reading_en": "Acts 7–8",
+  "reading_ta": "அப்போஸ்தலர் 7–8",
+  "chapters": [
+   [
+    43,
+    6
+   ],
+   [
+    43,
+    7
+   ]
+  ],
+  "words": 2324
+ },
+ {
+  "day": 324,
+  "date": "2027-11-20",
+  "weekday": "Sat",
+  "reading_en": "Acts 9–10",
+  "reading_ta": "அப்போஸ்தலர் 9–10",
+  "chapters": [
+   [
+    43,
+    8
+   ],
+   [
+    43,
+    9
+   ]
+  ],
+  "words": 2161
+ },
+ {
+  "day": 325,
+  "date": "2027-11-21",
+  "weekday": "Sun",
+  "reading_en": "Acts 11–13",
+  "reading_ta": "அப்போஸ்தலர் 11–13",
+  "chapters": [
+   [
+    43,
+    10
+   ],
+   [
+    43,
+    11
+   ],
+   [
+    43,
+    12
+   ]
+  ],
+  "words": 2610
+ },
+ {
+  "day": 326,
+  "date": "2027-11-22",
+  "weekday": "Mon",
+  "reading_en": "Acts 14–16",
+  "reading_ta": "அப்போஸ்தலர் 14–16",
+  "chapters": [
+   [
+    43,
+    13
+   ],
+   [
+    43,
+    14
+   ],
+   [
+    43,
+    15
+   ]
+  ],
+  "words": 2504
+ },
+ {
+  "day": 327,
+  "date": "2027-11-23",
+  "weekday": "Tue",
+  "reading_en": "Acts 17–19",
+  "reading_ta": "அப்போஸ்தலர் 17–19",
+  "chapters": [
+   [
+    43,
+    16
+   ],
+   [
+    43,
+    17
+   ],
+   [
+    43,
+    18
+   ]
+  ],
+  "words": 2504
+ },
+ {
+  "day": 328,
+  "date": "2027-11-24",
+  "weekday": "Wed",
+  "reading_en": "Acts 20–21",
+  "reading_ta": "அப்போஸ்தலர் 20–21",
+  "chapters": [
+   [
+    43,
+    19
+   ],
+   [
+    43,
+    20
+   ]
+  ],
+  "words": 1953
+ },
+ {
+  "day": 329,
+  "date": "2027-11-25",
+  "weekday": "Thu",
+  "reading_en": "Acts 22–23",
+  "reading_ta": "அப்போஸ்தலர் 22–23",
+  "chapters": [
+   [
+    43,
+    21
+   ],
+   [
+    43,
+    22
+   ]
+  ],
+  "words": 1700
+ },
+ {
+  "day": 330,
+  "date": "2027-11-26",
+  "weekday": "Fri",
+  "reading_en": "Acts 24–26",
+  "reading_ta": "அப்போஸ்தலர் 24–26",
+  "chapters": [
+   [
+    43,
+    23
+   ],
+   [
+    43,
+    24
+   ],
+   [
+    43,
+    25
+   ]
+  ],
+  "words": 2140
+ },
+ {
+  "day": 331,
+  "date": "2027-11-27",
+  "weekday": "Sat",
+  "reading_en": "Acts 27–28",
+  "reading_ta": "அப்போஸ்தலர் 27–28",
+  "chapters": [
+   [
+    43,
+    26
+   ],
+   [
+    43,
+    27
+   ]
+  ],
+  "words": 1859
+ },
+ {
+  "day": 332,
+  "date": "2027-11-28",
+  "weekday": "Sun",
+  "reading_en": "Romans 1–4",
+  "reading_ta": "ரோமர் 1–4",
+  "chapters": [
+   [
+    44,
+    0
+   ],
+   [
+    44,
+    1
+   ],
+   [
+    44,
+    2
+   ],
+   [
+    44,
+    3
+   ]
+  ],
+  "words": 2431
+ },
+ {
+  "day": 333,
+  "date": "2027-11-29",
+  "weekday": "Mon",
+  "reading_en": "Romans 5–8",
+  "reading_ta": "ரோமர் 5–8",
+  "chapters": [
+   [
+    44,
+    4
+   ],
+   [
+    44,
+    5
+   ],
+   [
+    44,
+    6
+   ],
+   [
+    44,
+    7
+   ]
+  ],
+  "words": 2480
+ },
+ {
+  "day": 334,
+  "date": "2027-11-30",
+  "weekday": "Tue",
+  "reading_en": "Romans 9–12",
+  "reading_ta": "ரோமர் 9–12",
+  "chapters": [
+   [
+    44,
+    8
+   ],
+   [
+    44,
+    9
+   ],
+   [
+    44,
+    10
+   ],
+   [
+    44,
+    11
+   ]
+  ],
+  "words": 2404
+ },
+ {
+  "day": 335,
+  "date": "2027-12-01",
+  "weekday": "Wed",
+  "reading_en": "Romans 13–16",
+  "reading_ta": "ரோமர் 13–16",
+  "chapters": [
+   [
+    44,
+    12
+   ],
+   [
+    44,
+    13
+   ],
+   [
+    44,
+    14
+   ],
+   [
+    44,
+    15
+   ]
+  ],
+  "words": 2135
+ },
+ {
+  "day": 336,
+  "date": "2027-12-02",
+  "weekday": "Thu",
+  "reading_en": "1 Corinthians 1–5",
+  "reading_ta": "1 கொரிந்தியர் 1–5",
+  "chapters": [
+   [
+    45,
+    0
+   ],
+   [
+    45,
+    1
+   ],
+   [
+    45,
+    2
+   ],
+   [
+    45,
+    3
+   ],
+   [
+    45,
+    4
+   ]
+  ],
+  "words": 2321
+ },
+ {
+  "day": 337,
+  "date": "2027-12-03",
+  "weekday": "Fri",
+  "reading_en": "1 Corinthians 6–9",
+  "reading_ta": "1 கொரிந்தியர் 6–9",
+  "chapters": [
+   [
+    45,
+    5
+   ],
+   [
+    45,
+    6
+   ],
+   [
+    45,
+    7
+   ],
+   [
+    45,
+    8
+   ]
+  ],
+  "words": 2410
+ },
+ {
+  "day": 338,
+  "date": "2027-12-04",
+  "weekday": "Sat",
+  "reading_en": "1 Corinthians 10–13",
+  "reading_ta": "1 கொரிந்தியர் 10–13",
+  "chapters": [
+   [
+    45,
+    9
+   ],
+   [
+    45,
+    10
+   ],
+   [
+    45,
+    11
+   ],
+   [
+    45,
+    12
+   ]
+  ],
+  "words": 2256
+ },
+ {
+  "day": 339,
+  "date": "2027-12-05",
+  "weekday": "Sun",
+  "reading_en": "1 Corinthians 14–16",
+  "reading_ta": "1 கொரிந்தியர் 14–16",
+  "chapters": [
+   [
+    45,
+    13
+   ],
+   [
+    45,
+    14
+   ],
+   [
+    45,
+    15
+   ]
+  ],
+  "words": 2505
+ },
+ {
+  "day": 340,
+  "date": "2027-12-06",
+  "weekday": "Mon",
+  "reading_en": "2 Corinthians 1–4",
+  "reading_ta": "2 கொரிந்தியர் 1–4",
+  "chapters": [
+   [
+    46,
+    0
+   ],
+   [
+    46,
+    1
+   ],
+   [
+    46,
+    2
+   ],
+   [
+    46,
+    3
+   ]
+  ],
+  "words": 1793
+ },
+ {
+  "day": 341,
+  "date": "2027-12-07",
+  "weekday": "Tue",
+  "reading_en": "2 Corinthians 5–9",
+  "reading_ta": "2 கொரிந்தியர் 5–9",
+  "chapters": [
+   [
+    46,
+    4
+   ],
+   [
+    46,
+    5
+   ],
+   [
+    46,
+    6
+   ],
+   [
+    46,
+    7
+   ],
+   [
+    46,
+    8
+   ]
+  ],
+  "words": 2231
+ },
+ {
+  "day": 342,
+  "date": "2027-12-08",
+  "weekday": "Wed",
+  "reading_en": "2 Corinthians 10–13",
+  "reading_ta": "2 கொரிந்தியர் 10–13",
+  "chapters": [
+   [
+    46,
+    9
+   ],
+   [
+    46,
+    10
+   ],
+   [
+    46,
+    11
+   ],
+   [
+    46,
+    12
+   ]
+  ],
+  "words": 2068
+ },
+ {
+  "day": 343,
+  "date": "2027-12-09",
+  "weekday": "Thu",
+  "reading_en": "Galatians 1–6",
+  "reading_ta": "கலாத்தியர் 1–6",
+  "chapters": [
+   [
+    47,
+    0
+   ],
+   [
+    47,
+    1
+   ],
+   [
+    47,
+    2
+   ],
+   [
+    47,
+    3
+   ],
+   [
+    47,
+    4
+   ],
+   [
+    47,
+    5
+   ]
+  ],
+  "words": 3091
+ },
+ {
+  "day": 344,
+  "date": "2027-12-10",
+  "weekday": "Fri",
+  "reading_en": "Ephesians 1–6",
+  "reading_ta": "எபேசியர் 1–6",
+  "chapters": [
+   [
+    48,
+    0
+   ],
+   [
+    48,
+    1
+   ],
+   [
+    48,
+    2
+   ],
+   [
+    48,
+    3
+   ],
+   [
+    48,
+    4
+   ],
+   [
+    48,
+    5
+   ]
+  ],
+  "words": 3030
+ },
+ {
+  "day": 345,
+  "date": "2027-12-11",
+  "weekday": "Sat",
+  "reading_en": "Philippians 1–4",
+  "reading_ta": "பிலிப்பியர் 1–4",
+  "chapters": [
+   [
+    49,
+    0
+   ],
+   [
+    49,
+    1
+   ],
+   [
+    49,
+    2
+   ],
+   [
+    49,
+    3
+   ]
+  ],
+  "words": 2185
+ },
+ {
+  "day": 346,
+  "date": "2027-12-12",
+  "weekday": "Sun",
+  "reading_en": "Colossians 1–4",
+  "reading_ta": "கொலோசெயர் 1–4",
+  "chapters": [
+   [
+    50,
+    0
+   ],
+   [
+    50,
+    1
+   ],
+   [
+    50,
+    2
+   ],
+   [
+    50,
+    3
+   ]
+  ],
+  "words": 1985
+ },
+ {
+  "day": 347,
+  "date": "2027-12-13",
+  "weekday": "Mon",
+  "reading_en": "1 Thessalonians 1–5",
+  "reading_ta": "1 தெசலோனிக்கேயர் 1–5",
+  "chapters": [
+   [
+    51,
+    0
+   ],
+   [
+    51,
+    1
+   ],
+   [
+    51,
+    2
+   ],
+   [
+    51,
+    3
+   ],
+   [
+    51,
+    4
+   ]
+  ],
+  "words": 1842
+ },
+ {
+  "day": 348,
+  "date": "2027-12-14",
+  "weekday": "Tue",
+  "reading_en": "2 Thessalonians 1–3",
+  "reading_ta": "2 தெசலோனிக்கேயர் 1–3",
+  "chapters": [
+   [
+    52,
+    0
+   ],
+   [
+    52,
+    1
+   ],
+   [
+    52,
+    2
+   ]
+  ],
+  "words": 1025
+ },
+ {
+  "day": 349,
+  "date": "2027-12-15",
+  "weekday": "Wed",
+  "reading_en": "1 Timothy 1–6",
+  "reading_ta": "1 தீமோத்தேயு 1–6",
+  "chapters": [
+   [
+    53,
+    0
+   ],
+   [
+    53,
+    1
+   ],
+   [
+    53,
+    2
+   ],
+   [
+    53,
+    3
+   ],
+   [
+    53,
+    4
+   ],
+   [
+    53,
+    5
+   ]
+  ],
+  "words": 2246
+ },
+ {
+  "day": 350,
+  "date": "2027-12-16",
+  "weekday": "Thu",
+  "reading_en": "2 Timothy 1–4",
+  "reading_ta": "2 தீமோத்தேயு 1–4",
+  "chapters": [
+   [
+    54,
+    0
+   ],
+   [
+    54,
+    1
+   ],
+   [
+    54,
+    2
+   ],
+   [
+    54,
+    3
+   ]
+  ],
+  "words": 1675
+ },
+ {
+  "day": 351,
+  "date": "2027-12-17",
+  "weekday": "Fri",
+  "reading_en": "Titus 1–3; Philemon",
+  "reading_ta": "தீத்து 1–3; பிலேமோன்",
+  "chapters": [
+   [
+    55,
+    0
+   ],
+   [
+    55,
+    1
+   ],
+   [
+    55,
+    2
+   ],
+   [
+    56,
+    0
+   ]
+  ],
+  "words": 1330
+ },
+ {
+  "day": 352,
+  "date": "2027-12-18",
+  "weekday": "Sat",
+  "reading_en": "Hebrews 1–6",
+  "reading_ta": "எபிரெயர் 1–6",
+  "chapters": [
+   [
+    57,
+    0
+   ],
+   [
+    57,
+    1
+   ],
+   [
+    57,
+    2
+   ],
+   [
+    57,
+    3
+   ],
+   [
+    57,
+    4
+   ],
+   [
+    57,
+    5
+   ]
+  ],
+  "words": 2327
+ },
+ {
+  "day": 353,
+  "date": "2027-12-19",
+  "weekday": "Sun",
+  "reading_en": "Hebrews 7–10",
+  "reading_ta": "எபிரெயர் 7–10",
+  "chapters": [
+   [
+    57,
+    6
+   ],
+   [
+    57,
+    7
+   ],
+   [
+    57,
+    8
+   ],
+   [
+    57,
+    9
+   ]
+  ],
+  "words": 2469
+ },
+ {
+  "day": 354,
+  "date": "2027-12-20",
+  "weekday": "Mon",
+  "reading_en": "Hebrews 11–13",
+  "reading_ta": "எபிரெயர் 11–13",
+  "chapters": [
+   [
+    57,
+    10
+   ],
+   [
+    57,
+    11
+   ],
+   [
+    57,
+    12
+   ]
+  ],
+  "words": 2131
+ },
+ {
+  "day": 355,
+  "date": "2027-12-21",
+  "weekday": "Tue",
+  "reading_en": "James 1–5",
+  "reading_ta": "யாக்கோபு 1–5",
+  "chapters": [
+   [
+    58,
+    0
+   ],
+   [
+    58,
+    1
+   ],
+   [
+    58,
+    2
+   ],
+   [
+    58,
+    3
+   ],
+   [
+    58,
+    4
+   ]
+  ],
+  "words": 2309
+ },
+ {
+  "day": 356,
+  "date": "2027-12-22",
+  "weekday": "Wed",
+  "reading_en": "1 Peter 1–5",
+  "reading_ta": "1 பேதுரு 1–5",
+  "chapters": [
+   [
+    59,
+    0
+   ],
+   [
+    59,
+    1
+   ],
+   [
+    59,
+    2
+   ],
+   [
+    59,
+    3
+   ],
+   [
+    59,
+    4
+   ]
+  ],
+  "words": 2485
+ },
+ {
+  "day": 357,
+  "date": "2027-12-23",
+  "weekday": "Thu",
+  "reading_en": "2 Peter 1–3",
+  "reading_ta": "2 பேதுரு 1–3",
+  "chapters": [
+   [
+    60,
+    0
+   ],
+   [
+    60,
+    1
+   ],
+   [
+    60,
+    2
+   ]
+  ],
+  "words": 1557
+ },
+ {
+  "day": 358,
+  "date": "2027-12-24",
+  "weekday": "Fri",
+  "reading_en": "1 John 1–5",
+  "reading_ta": "1 யோவான் 1–5",
+  "chapters": [
+   [
+    61,
+    0
+   ],
+   [
+    61,
+    1
+   ],
+   [
+    61,
+    2
+   ],
+   [
+    61,
+    3
+   ],
+   [
+    61,
+    4
+   ]
+  ],
+  "words": 2521
+ },
+ {
+  "day": 359,
+  "date": "2027-12-25",
+  "weekday": "Sat",
+  "reading_en": "2 John; 3 John; Jude",
+  "reading_ta": "2 யோவான்; 3 யோவான்; யூதா",
+  "chapters": [
+   [
+    62,
+    0
+   ],
+   [
+    63,
+    0
+   ],
+   [
+    64,
+    0
+   ]
+  ],
+  "words": 1202
+ },
+ {
+  "day": 360,
+  "date": "2027-12-26",
+  "weekday": "Sun",
+  "reading_en": "Revelation 1–3",
+  "reading_ta": "வெளிப்படுத்தின விசேஷம் 1–3",
+  "chapters": [
+   [
+    65,
+    0
+   ],
+   [
+    65,
+    1
+   ],
+   [
+    65,
+    2
+   ]
+  ],
+  "words": 2053
+ },
+ {
+  "day": 361,
+  "date": "2027-12-27",
+  "weekday": "Mon",
+  "reading_en": "Revelation 4–8",
+  "reading_ta": "வெளிப்படுத்தின விசேஷம் 4–8",
+  "chapters": [
+   [
+    65,
+    3
+   ],
+   [
+    65,
+    4
+   ],
+   [
+    65,
+    5
+   ],
+   [
+    65,
+    6
+   ],
+   [
+    65,
+    7
+   ]
+  ],
+  "words": 2213
+ },
+ {
+  "day": 362,
+  "date": "2027-12-28",
+  "weekday": "Tue",
+  "reading_en": "Revelation 9–12",
+  "reading_ta": "வெளிப்படுத்தின விசேஷம் 9–12",
+  "chapters": [
+   [
+    65,
+    8
+   ],
+   [
+    65,
+    9
+   ],
+   [
+    65,
+    10
+   ],
+   [
+    65,
+    11
+   ]
+  ],
+  "words": 2026
+ },
+ {
+  "day": 363,
+  "date": "2027-12-29",
+  "weekday": "Wed",
+  "reading_en": "Revelation 13–16",
+  "reading_ta": "வெளிப்படுத்தின விசேஷம் 13–16",
+  "chapters": [
+   [
+    65,
+    12
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    14
+   ],
+   [
+    65,
+    15
+   ]
+  ],
+  "words": 2009
+ },
+ {
+  "day": 364,
+  "date": "2027-12-30",
+  "weekday": "Thu",
+  "reading_en": "Revelation 17–19",
+  "reading_ta": "வெளிப்படுத்தின விசேஷம் 17–19",
+  "chapters": [
+   [
+    65,
+    16
+   ],
+   [
+    65,
+    17
+   ],
+   [
+    65,
+    18
+   ]
+  ],
+  "words": 1904
+ },
+ {
+  "day": 365,
+  "date": "2027-12-31",
+  "weekday": "Fri",
+  "reading_en": "Revelation 20–22",
+  "reading_ta": "வெளிப்படுத்தின விசேஷம் 20–22",
+  "chapters": [
+   [
+    65,
+    19
+   ],
+   [
+    65,
+    20
+   ],
+   [
+    65,
+    21
+   ]
+  ],
+  "words": 1801
+ }
+]

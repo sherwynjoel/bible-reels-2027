@@ -1,0 +1,12 @@
+numpy
+pillow
+cairosvg
+piper-tts
+onnxruntime
+# Tamil voice (Kuyil)
+torch>=2.1
+soundfile
+scipy
+safetensors>=0.8.0
+cmudict
+uraikal>=0.1,<0.2
